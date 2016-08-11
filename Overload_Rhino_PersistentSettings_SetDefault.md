@@ -1,0 +1,13 @@
+# PersistentSettings.SetDefault Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault">SetDefault(String, Point3d)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault_1">SetDefault(String, Boolean)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault_2">SetDefault(String, Byte)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault_3">SetDefault(String, Char)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault_4">SetDefault(String, DateTime)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault_5">SetDefault(String, Double)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault_6">SetDefault(String, Color)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault_7">SetDefault(String, Point)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault_8">SetDefault(String, Rectangle)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault_9">SetDefault(String, Size)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault_10">SetDefault(String, Int32)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault_11">SetDefault(String, String)</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_PersistentSettings_SetDefault_12">SetDefault(String, String[])</a></td><td /></tr></table>&nbsp;
+<a href="#persistentsettings.setdefault-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_PersistentSettings">PersistentSettings Class</a><br /><a href="N_Rhino">Rhino Namespace</a><br />

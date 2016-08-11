@@ -1,0 +1,41 @@
+# Brep.CreateFromSweep Method (Curve, Curve, Boolean, Double)
+ 
+
+General 1 rail sweep. If you are not producing the sweep results that you are after, then use the SweepOneRail class with options to generate the swept geometry
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static Brep[] CreateFromSweep(
+	Curve rail,
+	Curve shape,
+	bool closed,
+	double tolerance
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Function CreateFromSweep ( 
+	rail As Curve,
+	shape As Curve,
+	closed As Boolean,
+	tolerance As Double
+) As Brep()
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>rail</dt><dd>Type: <a href="T_Rhino_Geometry_Curve">Rhino.Geometry.Curve</a><br />Rail to sweep shapes along</dd><dt>shape</dt><dd>Type: <a href="T_Rhino_Geometry_Curve">Rhino.Geometry.Curve</a><br />Shape curve</dd><dt>closed</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />Only matters if shape is closed</dd><dt>tolerance</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />Tolerance for fitting surface and rails</dd></dl>
+
+#### Return Value
+Type: <a href="T_Rhino_Geometry_Brep">Brep</a>[]<br />Array of Brep sweep results
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Brep">Brep Class</a><br /><a href="Overload_Rhino_Geometry_Brep_CreateFromSweep">CreateFromSweep Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

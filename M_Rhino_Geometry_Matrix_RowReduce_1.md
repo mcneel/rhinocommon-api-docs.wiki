@@ -1,0 +1,42 @@
+# Matrix.RowReduce Method (Double, Double, Double)
+ 
+
+Row reduces a matrix to calculate rank and determinant.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public int RowReduce(
+	double zeroTolerance,
+	out double determinant,
+	out double pivot
+)
+```
+
+**VB**<br />
+``` VB
+Public Function RowReduce ( 
+	zeroTolerance As Double,
+	<OutAttribute> ByRef determinant As Double,
+	<OutAttribute> ByRef pivot As Double
+) As Integer
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>zeroTolerance</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />(>=0.0) zero tolerance for pivot test. If a the absolute value of a pivot is <= zeroTolerance, then the pivot is assumed to be zero.</dd><dt>determinant</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />value of determinant is returned here.</dd><dt>pivot</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />value of the smallest pivot is returned here.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />Rank of the matrix.
+
+## Remarks
+The matrix itself is row reduced so that the result is an upper triangular matrix with 1's on the diagonal.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Matrix">Matrix Class</a><br /><a href="Overload_Rhino_Geometry_Matrix_RowReduce">RowReduce Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

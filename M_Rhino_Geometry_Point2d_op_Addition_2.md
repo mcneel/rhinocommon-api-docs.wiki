@@ -1,0 +1,37 @@
+# Point2d.Addition Operator (Vector2d, Point2d)
+ 
+
+Adds a vector with a point.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static Point2d operator +(
+	Vector2d vector,
+	Point2d point
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Operator + ( 
+	vector As Vector2d,
+	point As Point2d
+) As Point2d
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>vector</dt><dd>Type: <a href="T_Rhino_Geometry_Vector2d">Rhino.Geometry.Vector2d</a><br />A vector.</dd><dt>point</dt><dd>Type: <a href="T_Rhino_Geometry_Point2d">Rhino.Geometry.Point2d</a><br />A point.</dd></dl>
+
+#### Return Value
+Type: <a href="T_Rhino_Geometry_Point2d">Point2d</a><br />A new point that is coordinatewise summed with the vector.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Point2d">Point2d Structure</a><br /><a href="Overload_Rhino_Geometry_Point2d_op_Addition">Addition Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

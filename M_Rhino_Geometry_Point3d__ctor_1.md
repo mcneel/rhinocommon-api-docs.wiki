@@ -1,0 +1,32 @@
+# Point3d Constructor (Point3f)
+ 
+
+Initializes a new point by copying coordinates from a single-precision point.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public Point3d(
+	Point3f point
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub New ( 
+	point As Point3f
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>point</dt><dd>Type: <a href="T_Rhino_Geometry_Point3f">Rhino.Geometry.Point3f</a><br />A point.</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Point3d">Point3d Structure</a><br /><a href="Overload_Rhino_Geometry_Point3d__ctor">Point3d Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

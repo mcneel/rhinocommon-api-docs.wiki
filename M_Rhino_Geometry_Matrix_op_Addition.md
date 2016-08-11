@@ -1,0 +1,40 @@
+# Matrix.Addition Operator 
+ 
+
+Adds two matrices and returns a new sum matrix.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static Matrix operator +(
+	Matrix a,
+	Matrix b
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Operator + ( 
+	a As Matrix,
+	b As Matrix
+) As Matrix
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="T_Rhino_Geometry_Matrix">Rhino.Geometry.Matrix</a><br />A first matrix to use in calculation.</dd><dt>b</dt><dd>Type: <a href="T_Rhino_Geometry_Matrix">Rhino.Geometry.Matrix</a><br />Another matrix to use in calculation.</dd></dl>
+
+#### Return Value
+Type: <a href="T_Rhino_Geometry_Matrix">Matrix</a><br />The sum matrix.
+
+## Exceptions
+&nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/3w1b3114" target="_blank">ArgumentException</a></td><td>When the two matrices are not the same size.</td></tr></table>
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Matrix">Matrix Class</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

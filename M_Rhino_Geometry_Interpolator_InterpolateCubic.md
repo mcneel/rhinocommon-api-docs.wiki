@@ -1,0 +1,35 @@
+# Interpolator.InterpolateCubic Method 
+ 
+
+Sample the list of numbers with cubic interpolation.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public double InterpolateCubic(
+	double t
+)
+```
+
+**VB**<br />
+``` VB
+Public Function InterpolateCubic ( 
+	t As Double
+) As Double
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>t</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />Parameter to sample at. The integer portion of the parameter indicates the index of the left-hand value. If this Interpolator is cyclical, parameters will be wrapped.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a><br />The sampled value at t.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Interpolator">Interpolator Class</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

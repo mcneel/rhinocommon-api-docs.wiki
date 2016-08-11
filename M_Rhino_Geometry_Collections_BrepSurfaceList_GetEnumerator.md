@@ -1,0 +1,31 @@
+# BrepSurfaceList.GetEnumerator Method 
+ 
+
+Gets an enumerator that visits all surfaces.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public IEnumerator<Surface> GetEnumerator()
+```
+
+**VB**<br />
+``` VB
+Public Function GetEnumerator As IEnumerator(Of Surface)
+```
+
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/78dfe2yb" target="_blank">IEnumerator</a>(<a href="T_Rhino_Geometry_Surface">Surface</a>)<br />The enumerator.
+
+#### Implements
+<a href="http://msdn2.microsoft.com/en-us/library/s793z9y2" target="_blank">IEnumerable(T).GetEnumerator()</a><br />
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Collections_BrepSurfaceList">BrepSurfaceList Class</a><br /><a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections Namespace</a><br />

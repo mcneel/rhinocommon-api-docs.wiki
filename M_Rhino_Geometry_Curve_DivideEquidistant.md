@@ -1,0 +1,35 @@
+# Curve.DivideEquidistant Method 
+ 
+
+Calculates 3d points on a curve where the linear distance between the points is equal.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public Point3d[] DivideEquidistant(
+	double distance
+)
+```
+
+**VB**<br />
+``` VB
+Public Function DivideEquidistant ( 
+	distance As Double
+) As Point3d()
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>distance</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The distance betwen division points.</dd></dl>
+
+#### Return Value
+Type: <a href="T_Rhino_Geometry_Point3d">Point3d</a>[]<br />An array of equidistant points, or null on error.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Curve">Curve Class</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

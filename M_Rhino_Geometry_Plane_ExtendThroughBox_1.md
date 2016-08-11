@@ -1,0 +1,39 @@
+# Plane.ExtendThroughBox Method (Box, Interval, Interval)
+ 
+
+Extend this plane through a Box.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public bool ExtendThroughBox(
+	Box box,
+	out Interval s,
+	out Interval t
+)
+```
+
+**VB**<br />
+``` VB
+Public Function ExtendThroughBox ( 
+	box As Box,
+	<OutAttribute> ByRef s As Interval,
+	<OutAttribute> ByRef t As Interval
+) As Boolean
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>box</dt><dd>Type: <a href="T_Rhino_Geometry_Box">Rhino.Geometry.Box</a><br />A box to use for extension.</dd><dt>s</dt><dd>Type: <a href="T_Rhino_Geometry_Interval">Rhino.Geometry.Interval</a><br />If this function returns true, the s parameter returns the Interval on the plane along the X direction that will encompass the Box.</dd><dt>t</dt><dd>Type: <a href="T_Rhino_Geometry_Interval">Rhino.Geometry.Interval</a><br />If this function returns true, the t parameter returns the Interval on the plane along the Y direction that will encompass the Box.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />true on success, false on failure.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Plane">Plane Structure</a><br /><a href="Overload_Rhino_Geometry_Plane_ExtendThroughBox">ExtendThroughBox Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

@@ -1,0 +1,37 @@
+# Point4d.Equality Operator 
+ 
+
+Determines whether two Point4d have equal values.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static bool operator ==(
+	Point4d a,
+	Point4d b
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Operator = ( 
+	a As Point4d,
+	b As Point4d
+) As Boolean
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="T_Rhino_Geometry_Point4d">Rhino.Geometry.Point4d</a><br />The first point.</dd><dt>b</dt><dd>Type: <a href="T_Rhino_Geometry_Point4d">Rhino.Geometry.Point4d</a><br />The second point.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />true if the coordinates of the two points are equal; otherwise false.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Point4d">Point4d Structure</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

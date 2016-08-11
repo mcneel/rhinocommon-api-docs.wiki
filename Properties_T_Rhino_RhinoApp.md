@@ -1,0 +1,41 @@
+# RhinoApp Properties
+ 
+
+The <a href="T_Rhino_RhinoApp">RhinoApp</a> type exposes the following members.
+
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_BuildDate">BuildDate</a></td><td>
+Gets the build date.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_CommandHistoryWindowText">CommandHistoryWindowText</a></td><td>
+Text in Rhino's command history window.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_CommandPrompt">CommandPrompt</a></td><td>
+Rhino command prompt.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_CurrentRhinoId">CurrentRhinoId</a></td><td>
+Gets the current ID of Rhino.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_DaysUntilExpiration">DaysUntilExpiration</a></td><td>
+Returns number of days until license expires. Zero when license is expired. Raises InvalidLicenseTypeException if LicenseExpires would return false.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_ExeServiceRelease">ExeServiceRelease</a></td><td>
+Service release version of Rhino executable (0, 1, 2, ...) The integer is the service release number of Rhino. For example, this function returns "0" if Rhino V4SR0 is running and returns "1" if Rhino V4SR1 is running.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_ExeVersion">ExeVersion</a></td><td>
+Major version of Rhino executable 4, 5, ...</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_InstallationType">InstallationType</a></td><td>
+Gets the product installation type, as seen in Rhino's ABOUT dialog box.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_InvokeRequired">InvokeRequired</a></td><td>
+Returns true if we are currently not running on the main user interface thread</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_IsLicenseValidated">IsLicenseValidated</a></td><td>
+Returns true if the license is validated false otherwise</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_IsRunningAutomated">IsRunningAutomated</a></td><td>
+Is Rhino currently being executed through automation</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_LicenseExpires">LicenseExpires</a></td><td>
+Returns true if the license will expire false otherwise</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_LicenseSavesLeft">LicenseSavesLeft</a></td><td>
+Returns number of saves left in save-limited Evaluation. Zero when evaluation is expired. Raises InvalidLicenseTypeException if LicenseType != EvaluationSaveLimited</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_Name">Name</a></td><td>
+Gets the application name.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_NodeType">NodeType</a></td><td>
+Gets license the node type.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_Rhino2Id">Rhino2Id</a></td><td>
+Gets the ID of Rhino 2.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_Rhino3Id">Rhino3Id</a></td><td>
+Gets the ID of Rhino 3.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_Rhino4Id">Rhino4Id</a></td><td>
+Gets the ID of Rhino 4.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_Rhino5Id">Rhino5Id</a></td><td>
+Gets the ID of Rhino 5.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_SdkServiceRelease">SdkServiceRelease</a></td><td>
+Rhino SDK 9 digit SDK service release number in the form YYYYMMDDn Service service release of the Rhino SDK supported by this executable. Rhino will only load plug-ins that require a service release of <= this release number. For example, SR1 will load all plug-ins made with any SDK released up through and including the SR1 SDK. But, SR1 will not load a plug-in built using the SR2 SDK. If an "old" Rhino tries to load a "new" plug-in, the user is told that they have to get a free Rhino.exe update in order for the plug-in to load. Rhino.exe updates are available from http://www.rhino3d.com.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_SdkVersion">SdkVersion</a></td><td>
+Rhino SDK 9 digit SDK version number in the form YYYYMMDDn Rhino will only load plug-ins that were build with exactly the same version of the SDK.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_SerialNumber">SerialNumber</a></td><td>
+Gets the product serial number, as seen in Rhino's ABOUT dialog box.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_ToolbarFiles">ToolbarFiles</a></td><td>
+Collection of currently open toolbar files in the application</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_ValidationGracePeriodDaysLeft">ValidationGracePeriodDaysLeft</a></td><td>
+Returns number of days within which validation must occur. Zero when validation grace period has expired. Raises InvalidLicenseTypeException if LicenseType is one of: EvaluationSaveLimited EvaluationTimeLimited Viewer Unknown</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_Version">Version</a></td><td>
+File version of the main Rhino process</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_RhinoApp_VersionControlRevision">VersionControlRevision</a></td><td>
+McNeel version control revision identifier at the time this version of Rhino was built.</td></tr></table>&nbsp;
+<a href="#rhinoapp-properties">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_RhinoApp">RhinoApp Class</a><br /><a href="N_Rhino">Rhino Namespace</a><br />

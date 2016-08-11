@@ -1,0 +1,38 @@
+# MeshFace.Set Method (Int32, Int32, Int32, Int32)
+ 
+
+Sets all the corners for this face as a quad.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public void Set(
+	int a,
+	int b,
+	int c,
+	int d
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub Set ( 
+	a As Integer,
+	b As Integer,
+	c As Integer,
+	d As Integer
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>a</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Index of first corner.</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Index of second corner.</dd><dt>c</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Index of third corner.</dd><dt>d</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Index of fourth corner.</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_MeshFace">MeshFace Structure</a><br /><a href="Overload_Rhino_Geometry_MeshFace_Set">Set Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

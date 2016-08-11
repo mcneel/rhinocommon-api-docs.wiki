@@ -1,0 +1,36 @@
+# LicenseData Constructor (String, String, String)
+ 
+
+Public constructor.
+
+**Namespace:**&nbsp;<a href="N_Rhino_PlugIns">Rhino.PlugIns</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public LicenseData(
+	string productLicense,
+	string serialNumber,
+	string licenseTitle
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub New ( 
+	productLicense As String,
+	serialNumber As String,
+	licenseTitle As String
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>productLicense</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="productLicense"/> documentation for "M:Rhino.PlugIns.LicenseData.#ctor(System.String,System.String,System.String)"\]</dd><dt>serialNumber</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="serialNumber"/> documentation for "M:Rhino.PlugIns.LicenseData.#ctor(System.String,System.String,System.String)"\]</dd><dt>licenseTitle</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="licenseTitle"/> documentation for "M:Rhino.PlugIns.LicenseData.#ctor(System.String,System.String,System.String)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_PlugIns_LicenseData">LicenseData Class</a><br /><a href="Overload_Rhino_PlugIns_LicenseData__ctor">LicenseData Overload</a><br /><a href="N_Rhino_PlugIns">Rhino.PlugIns Namespace</a><br />

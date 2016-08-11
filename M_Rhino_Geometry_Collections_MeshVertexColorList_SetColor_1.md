@@ -1,0 +1,43 @@
+# MeshVertexColorList.SetColor Method (Int32, Color)
+ 
+
+Sets or adds a vertex to the Vertex List. 
+If [index] is less than [Count], the existing vertex at [index] will be modified.
+
+If [index] equals [Count], a new vertex is appended to the end of the vertex list.
+
+If [index] is larger than [Count], the function will return false.
+
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public bool SetColor(
+	int index,
+	Color color
+)
+```
+
+**VB**<br />
+``` VB
+Public Function SetColor ( 
+	index As Integer,
+	color As Color
+) As Boolean
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Index of vertex color to set. If index equals Count, then the color will be appended.</dd><dt>color</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">System.Drawing.Color</a><br />Color to set, Alpha channels will be ignored.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />true on success, false on failure.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Collections_MeshVertexColorList">MeshVertexColorList Class</a><br /><a href="Overload_Rhino_Geometry_Collections_MeshVertexColorList_SetColor">SetColor Overload</a><br /><a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections Namespace</a><br />

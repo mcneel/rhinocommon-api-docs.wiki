@@ -1,0 +1,35 @@
+# PolyCurve.Append Method (Line)
+ 
+
+Appends and matches the start of the line to the end of polycurve. This function will fail if the polycurve is closed.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public bool Append(
+	Line line
+)
+```
+
+**VB**<br />
+``` VB
+Public Function Append ( 
+	line As Line
+) As Boolean
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>line</dt><dd>Type: <a href="T_Rhino_Geometry_Line">Rhino.Geometry.Line</a><br />Line segment to append.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />true on success, false on failure.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_PolyCurve">PolyCurve Class</a><br /><a href="Overload_Rhino_Geometry_PolyCurve_Append">Append Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

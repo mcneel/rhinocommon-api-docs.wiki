@@ -1,0 +1,29 @@
+# InstanceDefinition.Url Property 
+ 
+
+The hyperlink URL that is executed when the UrlDescription hyperlink is clicked on in the Insert and Block UI
+
+**Namespace:**&nbsp;<a href="N_Rhino_DocObjects">Rhino.DocObjects</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public string Url { get; }
+```
+
+**VB**<br />
+``` VB
+Public ReadOnly Property Url As String
+	Get
+```
+
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_DocObjects_InstanceDefinition">InstanceDefinition Class</a><br /><a href="N_Rhino_DocObjects">Rhino.DocObjects Namespace</a><br />

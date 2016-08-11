@@ -1,0 +1,35 @@
+# Quaternion.DistanceTo Method 
+ 
+
+Computes the distance or norm of the difference between this and another quaternion.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public double DistanceTo(
+	Quaternion q
+)
+```
+
+**VB**<br />
+``` VB
+Public Function DistanceTo ( 
+	q As Quaternion
+) As Double
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>q</dt><dd>Type: <a href="T_Rhino_Geometry_Quaternion">Rhino.Geometry.Quaternion</a><br />Another quaternion.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a><br />(this - q).Length.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Quaternion">Quaternion Structure</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

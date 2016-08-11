@@ -1,0 +1,37 @@
+# Point2d.Addition Operator (Point2d, Point2d)
+ 
+
+Adds a point with a point.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static Point2d operator +(
+	Point2d point1,
+	Point2d point2
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Operator + ( 
+	point1 As Point2d,
+	point2 As Point2d
+) As Point2d
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>point1</dt><dd>Type: <a href="T_Rhino_Geometry_Point2d">Rhino.Geometry.Point2d</a><br />A point.</dd><dt>point2</dt><dd>Type: <a href="T_Rhino_Geometry_Point2d">Rhino.Geometry.Point2d</a><br />A point.</dd></dl>
+
+#### Return Value
+Type: <a href="T_Rhino_Geometry_Point2d">Point2d</a><br />A new point that is coordinatewise summed with the other point.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Point2d">Point2d Structure</a><br /><a href="Overload_Rhino_Geometry_Point2d_op_Addition">Addition Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

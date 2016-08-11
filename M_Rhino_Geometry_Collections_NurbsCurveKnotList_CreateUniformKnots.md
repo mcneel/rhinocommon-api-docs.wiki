@@ -1,0 +1,35 @@
+# NurbsCurveKnotList.CreateUniformKnots Method 
+ 
+
+Compute a clamped, uniform knot vector based on the current degree and control point count. Does not change values of control vertices.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public bool CreateUniformKnots(
+	double knotSpacing
+)
+```
+
+**VB**<br />
+``` VB
+Public Function CreateUniformKnots ( 
+	knotSpacing As Double
+) As Boolean
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>knotSpacing</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />Spacing of subsequent knots.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />true on success, false on failure.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Collections_NurbsCurveKnotList">NurbsCurveKnotList Class</a><br /><a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections Namespace</a><br />

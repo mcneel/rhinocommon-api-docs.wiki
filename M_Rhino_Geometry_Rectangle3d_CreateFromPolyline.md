@@ -1,0 +1,35 @@
+# Rectangle3d.CreateFromPolyline Method (IEnumerable(Point3d))
+ 
+
+Attempts to create a rectangle from a polyline. In order for the polyline to qualify as a rectangle, it must have 4 or 5 corner points (i.e. it need not be closed).
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static Rectangle3d CreateFromPolyline(
+	IEnumerable<Point3d> polyline
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Function CreateFromPolyline ( 
+	polyline As IEnumerable(Of Point3d)
+) As Rectangle3d
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>polyline</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">System.Collections.Generic.IEnumerable</a>(<a href="T_Rhino_Geometry_Point3d">Point3d</a>)<br />Polyline to parse.</dd></dl>
+
+#### Return Value
+Type: <a href="T_Rhino_Geometry_Rectangle3d">Rectangle3d</a><br />A rectangle that is shaped similarly to the polyline or Rectangle3d.Unset if the polyline does not represent a rectangle.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Rectangle3d">Rectangle3d Structure</a><br /><a href="Overload_Rhino_Geometry_Rectangle3d_CreateFromPolyline">CreateFromPolyline Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

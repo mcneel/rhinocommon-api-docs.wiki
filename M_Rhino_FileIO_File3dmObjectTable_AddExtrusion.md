@@ -1,0 +1,35 @@
+# File3dmObjectTable.AddExtrusion Method (Extrusion)
+ 
+
+Adds an extrusion object to Rhino.
+
+**Namespace:**&nbsp;<a href="N_Rhino_FileIO">Rhino.FileIO</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public Guid AddExtrusion(
+	Extrusion extrusion
+)
+```
+
+**VB**<br />
+``` VB
+Public Function AddExtrusion ( 
+	extrusion As Extrusion
+) As Guid
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>extrusion</dt><dd>Type: <a href="T_Rhino_Geometry_Extrusion">Rhino.Geometry.Extrusion</a><br />A duplicate of this extrusion is added to Rhino.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/cey1zx63" target="_blank">Guid</a><br />A unique identifier for the object.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_FileIO_File3dmObjectTable">File3dmObjectTable Class</a><br /><a href="Overload_Rhino_FileIO_File3dmObjectTable_AddExtrusion">AddExtrusion Overload</a><br /><a href="N_Rhino_FileIO">Rhino.FileIO Namespace</a><br />

@@ -1,0 +1,28 @@
+# ObjRef.TextDot Method 
+ 
+
+Gets the text dot if the referenced geometry is one.
+
+**Namespace:**&nbsp;<a href="N_Rhino_DocObjects">Rhino.DocObjects</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public TextDot TextDot()
+```
+
+**VB**<br />
+``` VB
+Public Function TextDot As TextDot
+```
+
+
+#### Return Value
+Type: <a href="T_Rhino_Geometry_TextDot">TextDot</a><br />A text dot; or null if the referenced object is not a text dot, or on error.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_DocObjects_ObjRef">ObjRef Class</a><br /><a href="N_Rhino_DocObjects">Rhino.DocObjects Namespace</a><br />

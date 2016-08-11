@@ -1,0 +1,45 @@
+# Brep.CreateFromLoftRefit Method 
+ 
+
+Constructs one or more Breps by lofting through a set of curves. Input for the loft is simplified by refitting to a specified tolerance.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static Brep[] CreateFromLoftRefit(
+	IEnumerable<Curve> curves,
+	Point3d start,
+	Point3d end,
+	LoftType loftType,
+	bool closed,
+	double refitTolerance
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Function CreateFromLoftRefit ( 
+	curves As IEnumerable(Of Curve),
+	start As Point3d,
+	end As Point3d,
+	loftType As LoftType,
+	closed As Boolean,
+	refitTolerance As Double
+) As Brep()
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>curves</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">System.Collections.Generic.IEnumerable</a>(<a href="T_Rhino_Geometry_Curve">Curve</a>)<br />The curves to loft through. This function will not perform any curve sorting. You must pass in curves in the order you want them lofted. This function will not adjust the directions of open curves. Use Curve.DoDirectionsMatch and Curve.Reverse to adjust the directions of open curves. This function will not adjust the seams of closed curves. Use Curve.ChangeClosedCurveSeam to adjust the seam of closed curves.</dd><dt>start</dt><dd>Type: <a href="T_Rhino_Geometry_Point3d">Rhino.Geometry.Point3d</a><br />Optional starting point of loft. Use Point3d.Unset if you do not want to include a start point.</dd><dt>end</dt><dd>Type: <a href="T_Rhino_Geometry_Point3d">Rhino.Geometry.Point3d</a><br />Optional ending point of lost. Use Point3d.Unset if you do not want to include an end point.</dd><dt>loftType</dt><dd>Type: <a href="T_Rhino_Geometry_LoftType">Rhino.Geometry.LoftType</a><br />type of loft to perform.</dd><dt>closed</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />true if the last curve in this loft should be connected back to the first one.</dd><dt>refitTolerance</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />A distance to use in refitting, or 0 if you want to turn this parameter off.</dd></dl>
+
+#### Return Value
+Type: <a href="T_Rhino_Geometry_Brep">Brep</a>[]<br />Constructs a closed surface, continuing the surface past the last curve around to the first curve. Available when you have selected three shape curves.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Brep">Brep Class</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

@@ -1,0 +1,42 @@
+# Matrix.RowReduce Method (Double, Point3d[], Double)
+ 
+
+Row reduces a matrix as the first step in solving M*X=b where b is a column of 3d points.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public int RowReduce(
+	double zeroTolerance,
+	Point3d[] b,
+	out double pivot
+)
+```
+
+**VB**<br />
+``` VB
+Public Function RowReduce ( 
+	zeroTolerance As Double,
+	b As Point3d(),
+	<OutAttribute> ByRef pivot As Double
+) As Integer
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>zeroTolerance</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />(>=0.0) zero tolerance for pivot test. If the absolute value of a pivot is <= zero_tolerance, then the pivot is assumed to be zero.</dd><dt>b</dt><dd>Type: <a href="T_Rhino_Geometry_Point3d">Rhino.Geometry.Point3d</a>[]<br />An array of RowCount 3d points that is row reduced with the matrix.</dd><dt>pivot</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The value of the smallest pivot is returned here.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />Rank of the matrix.
+
+## Remarks
+The matrix itself is row reduced so that the result is an upper triangular matrix with 1's on the diagonal.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Matrix">Matrix Class</a><br /><a href="Overload_Rhino_Geometry_Matrix_RowReduce">RowReduce Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

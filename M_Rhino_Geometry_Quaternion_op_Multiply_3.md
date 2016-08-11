@@ -1,0 +1,37 @@
+# Quaternion.Multiply Operator (Quaternion, Single)
+ 
+
+Multiplies (scales) all quaternion coefficients by a factor and returns a new quaternion with the result.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static Quaternion operator *(
+	Quaternion q,
+	float x
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Operator * ( 
+	q As Quaternion,
+	x As Single
+) As Quaternion
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>q</dt><dd>Type: <a href="T_Rhino_Geometry_Quaternion">Rhino.Geometry.Quaternion</a><br />A quaternion.</dd><dt>x</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />A number.</dd></dl>
+
+#### Return Value
+Type: <a href="T_Rhino_Geometry_Quaternion">Quaternion</a><br />A new quaternion.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Quaternion">Quaternion Structure</a><br /><a href="Overload_Rhino_Geometry_Quaternion_op_Multiply">Multiply Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

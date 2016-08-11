@@ -1,0 +1,50 @@
+# Point3d.CompareTo Method 
+ 
+
+Compares this <a href="T_Rhino_Geometry_Point3d">Point3d</a> with another <a href="T_Rhino_Geometry_Point3d">Point3d</a>. 
+Component evaluation priority is first X, then Y, then Z.
+
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public int CompareTo(
+	Point3d other
+)
+```
+
+**VB**<br />
+``` VB
+Public Function CompareTo ( 
+	other As Point3d
+) As Integer
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>other</dt><dd>Type: <a href="T_Rhino_Geometry_Point3d">Rhino.Geometry.Point3d</a><br />The other <a href="T_Rhino_Geometry_Point3d">Point3d</a> to use in comparison.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />
+0: if this is identical to other
+
+-1: if this.X < other.X
+
+-1: if this.X == other.X and this.Y < other.Y
+
+-1: if this.X == other.X and this.Y == other.Y and this.Z < other.Z
+
++1: otherwise.
+
+
+#### Implements
+<a href="http://msdn2.microsoft.com/en-us/library/43hc6wht" target="_blank">IComparable(T).CompareTo(T)</a><br />
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Point3d">Point3d Structure</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

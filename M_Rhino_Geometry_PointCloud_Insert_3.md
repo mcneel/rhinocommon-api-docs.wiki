@@ -1,0 +1,36 @@
+# PointCloud.Insert Method (Int32, Point3d, Color)
+ 
+
+Inserts a new point into the point list.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public void Insert(
+	int index,
+	Point3d point,
+	Color color
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub Insert ( 
+	index As Integer,
+	point As Point3d,
+	color As Color
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Insertion index.</dd><dt>point</dt><dd>Type: <a href="T_Rhino_Geometry_Point3d">Rhino.Geometry.Point3d</a><br />Point to append.</dd><dt>color</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">System.Drawing.Color</a><br />Color of new point.</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_PointCloud">PointCloud Class</a><br /><a href="Overload_Rhino_Geometry_PointCloud_Insert">Insert Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

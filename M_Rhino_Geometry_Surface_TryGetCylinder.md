@@ -1,0 +1,35 @@
+# Surface.TryGetCylinder Method (Cylinder)
+ 
+
+Tests a surface to see if it is a portion of a cylinder within RhinoMath.ZeroTolerance and return the cylinder.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public bool TryGetCylinder(
+	out Cylinder cylinder
+)
+```
+
+**VB**<br />
+``` VB
+Public Function TryGetCylinder ( 
+	<OutAttribute> ByRef cylinder As Cylinder
+) As Boolean
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>cylinder</dt><dd>Type: <a href="T_Rhino_Geometry_Cylinder">Rhino.Geometry.Cylinder</a><br />On success, the cylinder parameters are filled in.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />true if the surface is a portion of a cylinder.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Surface">Surface Class</a><br /><a href="Overload_Rhino_Geometry_Surface_TryGetCylinder">TryGetCylinder Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

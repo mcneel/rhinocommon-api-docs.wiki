@@ -1,0 +1,42 @@
+# Brep.CreateBooleanDifference Method (Brep, Brep, Double)
+ 
+
+Compute the Solid Difference of two Breps.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static Brep[] CreateBooleanDifference(
+	Brep firstBrep,
+	Brep secondBrep,
+	double tolerance
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Function CreateBooleanDifference ( 
+	firstBrep As Brep,
+	secondBrep As Brep,
+	tolerance As Double
+) As Brep()
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>firstBrep</dt><dd>Type: <a href="T_Rhino_Geometry_Brep">Rhino.Geometry.Brep</a><br />First Brep for boolean difference.</dd><dt>secondBrep</dt><dd>Type: <a href="T_Rhino_Geometry_Brep">Rhino.Geometry.Brep</a><br />Second Brep for boolean difference.</dd><dt>tolerance</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />Tolerance to use for difference operation.</dd></dl>
+
+#### Return Value
+Type: <a href="T_Rhino_Geometry_Brep">Brep</a>[]<br />An array of Brep results or null on failure.
+
+## Remarks
+The solid orientation of the breps make a difference when calling this function
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Brep">Brep Class</a><br /><a href="Overload_Rhino_Geometry_Brep_CreateBooleanDifference">CreateBooleanDifference Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

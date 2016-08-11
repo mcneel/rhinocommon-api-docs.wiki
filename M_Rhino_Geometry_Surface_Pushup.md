@@ -1,0 +1,37 @@
+# Surface.Pushup Method (Curve, Double)
+ 
+
+Computes a 3d curve that is the composite of a 2d curve and the surface map.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public Curve Pushup(
+	Curve curve2d,
+	double tolerance
+)
+```
+
+**VB**<br />
+``` VB
+Public Function Pushup ( 
+	curve2d As Curve,
+	tolerance As Double
+) As Curve
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>curve2d</dt><dd>Type: <a href="T_Rhino_Geometry_Curve">Rhino.Geometry.Curve</a><br />a 2d curve whose image is in the surface's domain.</dd><dt>tolerance</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />the maximum acceptable distance from the returned 3d curve to the image of curve_2d on the surface.</dd></dl>
+
+#### Return Value
+Type: <a href="T_Rhino_Geometry_Curve">Curve</a><br />3d curve.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Surface">Surface Class</a><br /><a href="Overload_Rhino_Geometry_Surface_Pushup">Pushup Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

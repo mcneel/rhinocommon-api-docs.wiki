@@ -1,0 +1,34 @@
+# BinaryArchiveWriter.WriteObjRefArray Method 
+ 
+
+Writes a list, an array, or any enumerable of <a href="T_Rhino_DocObjects_ObjRef">ObjRef</a> to the archive. 
+The return will always be an array.
+
+
+**Namespace:**&nbsp;<a href="N_Rhino_FileIO">Rhino.FileIO</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public void WriteObjRefArray(
+	IEnumerable<ObjRef> objrefs
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub WriteObjRefArray ( 
+	objrefs As IEnumerable(Of ObjRef)
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>objrefs</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">System.Collections.Generic.IEnumerable</a>(<a href="T_Rhino_DocObjects_ObjRef">ObjRef</a>)<br />A value to write.</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_FileIO_BinaryArchiveWriter">BinaryArchiveWriter Class</a><br /><a href="N_Rhino_FileIO">Rhino.FileIO Namespace</a><br />

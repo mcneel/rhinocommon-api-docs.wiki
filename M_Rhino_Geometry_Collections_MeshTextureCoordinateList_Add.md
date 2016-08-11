@@ -1,0 +1,35 @@
+# MeshTextureCoordinateList.Add Method (Point2f)
+ 
+
+Adds a new texture coordinate to the end of the Texture list.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public int Add(
+	Point2f tc
+)
+```
+
+**VB**<br />
+``` VB
+Public Function Add ( 
+	tc As Point2f
+) As Integer
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>tc</dt><dd>Type: <a href="T_Rhino_Geometry_Point2f">Rhino.Geometry.Point2f</a><br />Texture coordinate to add.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />The index of the newly added texture coordinate.
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_Collections_MeshTextureCoordinateList">MeshTextureCoordinateList Class</a><br /><a href="Overload_Rhino_Geometry_Collections_MeshTextureCoordinateList_Add">Add Overload</a><br /><a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections Namespace</a><br />

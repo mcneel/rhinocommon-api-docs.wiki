@@ -1,0 +1,29 @@
+# BrepEdge.Valence Property 
+ 
+
+Gets the topological valency of this edge. The topological valency is defined by how many adjacent faces share this edge.
+
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public EdgeAdjacency Valence { get; }
+```
+
+**VB**<br />
+``` VB
+Public ReadOnly Property Valence As EdgeAdjacency
+	Get
+```
+
+
+#### Property Value
+Type: <a href="T_Rhino_Geometry_EdgeAdjacency">EdgeAdjacency</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Rhino_Geometry_BrepEdge">BrepEdge Class</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

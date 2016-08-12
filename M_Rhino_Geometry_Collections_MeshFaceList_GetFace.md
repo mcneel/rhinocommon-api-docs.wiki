@@ -3,7 +3,7 @@
 
 Returns the mesh face at the given index.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -27,6 +27,12 @@ Public Function GetFace (
 
 #### Return Value
 Type: <a href="T_Rhino_Geometry_MeshFace">MeshFace</a><br />The mesh face at the given index on success or MeshFace.Unset if the index is out of range.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

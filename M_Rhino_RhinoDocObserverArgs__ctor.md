@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_Rhino_RhinoDocObserverArgs">RhinoDocObserverArgs</a> class
 
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -24,6 +24,12 @@ Public Sub New (
 
 #### Parameters
 &nbsp;<dl><dt>doc</dt><dd>Type: <a href="T_Rhino_RhinoDoc">Rhino.RhinoDoc</a><br />\[Missing <param name="doc"/> documentation for "M:Rhino.RhinoDocObserverArgs.#ctor(Rhino.RhinoDoc)"\]</dd></dl>
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

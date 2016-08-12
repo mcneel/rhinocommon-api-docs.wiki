@@ -3,21 +3,20 @@
 
 Represents the plane and radius values of a sphere.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 [SerializableAttribute]
-public struct Sphere : IEpsilonComparable<Sphere>
+public struct Sphere
 ```
 
 **VB**<br />
 ``` VB
 <SerializableAttribute>
 Public Structure Sphere
-	Implements IEpsilonComparable(Of Sphere)
 ```
 
 The Sphere type exposes the following members.
@@ -78,6 +77,12 @@ Returns the fully qualified type name of this instance.
 Transforms this sphere. Note that non-similarity preserving transformations cannot be applied to a sphere as that would result in an ellipsoid.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Sphere_Translate">Translate</a></td><td>
 Moves this sphere along a motion vector.</td></tr></table>&nbsp;
 <a href="#sphere-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

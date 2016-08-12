@@ -3,7 +3,7 @@
 
 Gets a point at a certain normalized length along the curve. The length must be between or including 0.0 and 1.0, where 0.0 equals the start of the curve and 1.0 equals the end of the curve.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -27,6 +27,12 @@ Public Function PointAtNormalizedLength (
 
 #### Return Value
 Type: <a href="T_Rhino_Geometry_Point3d">Point3d</a><br />Point on the curve at the specified normalized length from the start point or Poin3d.Unset on failure.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

@@ -3,7 +3,7 @@
 
 Constructs a planar mesh grid.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -38,6 +38,12 @@ Type: <a href="T_Rhino_Geometry_Mesh">Mesh</a><br />\[Missing <returns> document
 
 ## Exceptions
 &nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/3w1b3114" target="_blank">ArgumentException</a></td><td>Thrown when plane is a null reference.</td></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/3w1b3114" target="_blank">ArgumentException</a></td><td>Thrown when xInterval is a null reference.</td></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/3w1b3114" target="_blank">ArgumentException</a></td><td>Thrown when yInterval is a null reference.</td></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/8xt94y6e" target="_blank">ArgumentOutOfRangeException</a></td><td>Thrown when xCount is less than or equal to zero.</td></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/8xt94y6e" target="_blank">ArgumentOutOfRangeException</a></td><td>Thrown when yCount is less than or equal to zero.</td></tr></table>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

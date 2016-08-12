@@ -3,7 +3,7 @@
 
 Expert user tool that replaces the 3d surface geometry use by the face.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -30,6 +30,12 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank
 
 ## Remarks
 If the face had a surface and new surface has a different shape, then you probably want to call something like RebuildEdges() to move the 3d edge curves so they will lie on the new surface. This doesn't delete the old surface; call Brep.CullUnusedSurfaces() or Brep.Compact() to remove unused surfaces.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

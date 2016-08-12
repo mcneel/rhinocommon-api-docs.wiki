@@ -3,7 +3,7 @@
 
 Determines if a 2d bounding box is iso-parameteric in the parameter space of this surface.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -27,6 +27,12 @@ Public Function IsIsoparametric (
 
 #### Return Value
 Type: <a href="T_Rhino_Geometry_IsoStatus">IsoStatus</a><br />IsoStatus flag describing the iso-parametric relationship between the surface and the bounding box.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

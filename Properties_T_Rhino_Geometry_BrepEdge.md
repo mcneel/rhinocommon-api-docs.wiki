@@ -14,7 +14,9 @@ The dimension is typically three. For parameter space trimming curves the dimens
 
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Curve_Domain">Domain</a></td><td>
 Gets or sets the domain of the curve.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepEdge_EdgeIndex">EdgeIndex</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepEdge_EdgeCurve">EdgeCurve</a></td><td>
+Get the brep.Curves3D[] 3d curve geometry used by this edge or null.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepEdge_EdgeCurveIndex">EdgeCurveIndex</a></td><td>
+Get the brep.Curves3D[] index of the 3d curve geometry used by this edge or -1.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepEdge_EdgeIndex">EdgeIndex</a></td><td>
 Gets the index of this edge in the Brep.Edges collection.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepEdge_EndVertex">EndVertex</a></td><td>
 BrepVertex at end of edge</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_GeometryBase_HasBrepForm">HasBrepForm</a></td><td>
 Returns true if the Brep.TryConvertBrep function will be successful for this object

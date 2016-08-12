@@ -3,7 +3,7 @@
 
 Opens a 3dm file and makes it the active document. If called on windows the active document will be saved and closed and the new document will be opened and become the active document. If called on the Mac the file will be opened in a new document window.
 
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -29,6 +29,12 @@ Public Shared Function Open (
 
 #### Return Value
 Type: <a href="T_Rhino_RhinoDoc">RhinoDoc</a><br />Returns the newly opened document on success or null on error.
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

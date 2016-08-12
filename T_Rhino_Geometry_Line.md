@@ -3,22 +3,21 @@
 
 Represents the value of start and end points in a single line segment.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 [SerializableAttribute]
-public struct Line : IEquatable<Line>, 
-	IEpsilonComparable<Line>
+public struct Line : IEquatable<Line>
 ```
 
 **VB**<br />
 ``` VB
 <SerializableAttribute>
 Public Structure Line
-	Implements IEquatable(Of Line), IEpsilonComparable(Of Line)
+	Implements IEquatable(Of Line)
 ```
 
 The Line type exposes the following members.
@@ -73,7 +72,9 @@ Finds the largest distance between this line as a finite segment and another fin
 Finds the largest distance between this line as a finite segment and a test point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Line_MinimumDistanceTo">MinimumDistanceTo(Line)</a></td><td>
 Finds the shortest distance between this line as a finite segment and another finite segment.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Line_MinimumDistanceTo_1">MinimumDistanceTo(Point3d)</a></td><td>
 Finds the shortest distance between this line as a finite segment and a test point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Line_PointAt">PointAt</a></td><td>
-Evaluates the line at the specified parameter.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Line_ToNurbsCurve">ToNurbsCurve</a></td><td>
+Evaluates the line at the specified parameter.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Line_PointAtLength">PointAtLength</a></td><td>
+Computes a point located at a specific metric distance from the line origin (<a href="P_Rhino_Geometry_Line_From">From</a>). 
+If line start and end coincide, then the start point is always returned.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Line_ToNurbsCurve">ToNurbsCurve</a></td><td>
 Constructs a nurbs curve representation of this line. This amounts to the same as calling NurbsCurve.CreateFromLine().</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Line_ToString">ToString</a></td><td>
 Contructs the string representation of this line, in the form "From,To".
  (Overrides <a href="http://msdn2.microsoft.com/en-us/library/wb77sz3h" target="_blank">ValueType.ToString()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Line_Transform">Transform</a></td><td>
@@ -88,6 +89,12 @@ Gets a plane that contains the line. The origin of the plane is at the start of 
 Determines whether two lines have the same value.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Line_op_Inequality">Inequality</a></td><td>
 Determines whether two lines have different values.</td></tr></table>&nbsp;
 <a href="#line-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

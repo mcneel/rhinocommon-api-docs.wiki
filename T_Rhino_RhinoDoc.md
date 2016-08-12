@@ -6,7 +6,7 @@ Represents an active model.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Rhino.RhinoDoc<br />
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -97,6 +97,12 @@ Called when object(s) are selected.</td></tr><tr><td>![Public event](media/pubev
 Called when any modification happens to a document objects texture mapping.</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")![Static member](media/static.gif "Static member")</td><td><a href="E_Rhino_RhinoDoc_UndeleteRhinoObject">UndeleteRhinoObject</a></td><td>
 Called if an object is un-deleted.</td></tr></table>&nbsp;
 <a href="#rhinodoc-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

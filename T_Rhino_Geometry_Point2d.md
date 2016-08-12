@@ -3,7 +3,7 @@
 
 Represents the two coordinates of a point in two-dimensional space, using <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a>-precision floating point numbers.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -11,7 +11,7 @@ Represents the two coordinates of a point in two-dimensional space, using <a hre
 ``` C#
 [SerializableAttribute]
 public struct Point2d : ISerializable, IEquatable<Point2d>, 
-	IComparable<Point2d>, IComparable, IEpsilonComparable<Point2d>
+	IComparable<Point2d>, IComparable
 ```
 
 **VB**<br />
@@ -19,7 +19,7 @@ public struct Point2d : ISerializable, IEquatable<Point2d>,
 <SerializableAttribute>
 Public Structure Point2d
 	Implements ISerializable, IEquatable(Of Point2d), 
-	IComparable(Of Point2d), IComparable, IEpsilonComparable(Of Point2d)
+	IComparable(Of Point2d), IComparable
 ```
 
 The Point2d type exposes the following members.
@@ -101,6 +101,12 @@ Multiplies a Point2d by a number.</td></tr><tr><td>![Public operator](media/pubo
 Subtracts point2 from point1.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point2d_op_Subtraction_1">Subtraction(Point2d, Vector2d)</a></td><td>
 Subtracts a vector from a point.</td></tr></table>&nbsp;
 <a href="#point2d-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

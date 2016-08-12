@@ -6,7 +6,7 @@
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Rhino.RhinoApp<br />
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -94,6 +94,12 @@ Occurs when the application finishes processing and is about to enter the idle s
 Is raised when the apllication is fully initialized.</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")![Static member](media/static.gif "Static member")</td><td><a href="E_Rhino_RhinoApp_KeyboardEvent">KeyboardEvent</a></td><td>
 Can add or removed delegates that are raised by a keyboard event.</td></tr></table>&nbsp;
 <a href="#rhinoapp-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

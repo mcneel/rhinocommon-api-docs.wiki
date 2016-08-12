@@ -1,39 +1,37 @@
-# BoundingBox Constructor (Double, Double, Double, Double, Double, Double)
+# BoundingBox Constructor (IEnumerable(Point3d), Transform)
  
 
-Constructs a boundingbox from numeric extremes.
+Constructs a boundingbox from a collection of points.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public BoundingBox(
-	double minX,
-	double minY,
-	double minZ,
-	double maxX,
-	double maxY,
-	double maxZ
+	IEnumerable<Point3d> points,
+	Transform xform
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Sub New ( 
-	minX As Double,
-	minY As Double,
-	minZ As Double,
-	maxX As Double,
-	maxY As Double,
-	maxZ As Double
+	points As IEnumerable(Of Point3d),
+	xform As Transform
 )
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>minX</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />Lower extreme for box X size.</dd><dt>minY</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />Lower extreme for box Y size.</dd><dt>minZ</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />Lower extreme for box Z size.</dd><dt>maxX</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />Upper extreme for box X size.</dd><dt>maxY</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />Upper extreme for box Y size.</dd><dt>maxZ</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />Upper extreme for box Z size.</dd></dl>
+&nbsp;<dl><dt>points</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">System.Collections.Generic.IEnumerable</a>(<a href="T_Rhino_Geometry_Point3d">Point3d</a>)<br />Points to include in the boundingbox.</dd><dt>xform</dt><dd>Type: <a href="T_Rhino_Geometry_Transform">Rhino.Geometry.Transform</a><br />Transformation.</dd></dl>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491<br />
 
 ## See Also
 

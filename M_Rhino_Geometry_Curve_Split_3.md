@@ -1,32 +1,42 @@
-# Curve.Split Method (Double)
+# Curve.Split Method (Surface, Double, Double)
  
 
-Splits (divides) the curve at the specified parameter. The parameter must be in the interior of the curve's domain.
+Splits a curve into pieces using a surface.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public Curve[] Split(
-	double t
+	Surface cutter,
+	double tolerance,
+	double angleToleranceRadians
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Function Split ( 
-	t As Double
+	cutter As Surface,
+	tolerance As Double,
+	angleToleranceRadians As Double
 ) As Curve()
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>t</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />Parameter to split the curve at in the interval returned by Domain().</dd></dl>
+&nbsp;<dl><dt>cutter</dt><dd>Type: <a href="T_Rhino_Geometry_Surface">Rhino.Geometry.Surface</a><br />A cutting surface or polysurface.</dd><dt>tolerance</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />A tolerance for computing intersections.</dd><dt>angleToleranceRadians</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />\[Missing <param name="angleToleranceRadians"/> documentation for "M:Rhino.Geometry.Curve.Split(Rhino.Geometry.Surface,System.Double,System.Double)"\]</dd></dl>
 
 #### Return Value
-Type: <a href="T_Rhino_Geometry_Curve">Curve</a>[]<br />Two curves on success, null on failure.
+Type: <a href="T_Rhino_Geometry_Curve">Curve</a>[]<br />An array of curves. This array can be empty.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491<br />
 
 ## See Also
 

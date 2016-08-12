@@ -3,7 +3,7 @@
 
 Retrieves a partition. See <a href="M_Rhino_Geometry_Mesh_CreatePartitions">CreatePartitions(Int32, Int32)</a> for details.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -27,6 +27,12 @@ Public Function GetPartition (
 
 #### Return Value
 Type: <a href="T_Rhino_Geometry_MeshPart">MeshPart</a><br />\[Missing <returns> documentation for "M:Rhino.Geometry.Mesh.GetPartition(System.Int32)"\]
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

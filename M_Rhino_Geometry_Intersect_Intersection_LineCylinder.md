@@ -3,7 +3,7 @@
 
 Intersects a line with a cylinder using exact calculations.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Intersect">Rhino.Geometry.Intersect</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Intersect">Rhino.Geometry.Intersect</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -35,6 +35,12 @@ Public Shared Function LineCylinder (
 Type: <a href="T_Rhino_Geometry_Intersect_LineCylinderIntersection">LineCylinderIntersection</a><br />If None is returned, the first point is the point on the line closest to the cylinder and the second point is the point on the cylinder closest to the line. 
 If <a href="T_Rhino_Geometry_Intersect_LineCylinderIntersection">Single</a> is returned, the first point is the point on the line and the second point is the same point on the cylinder.
 
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

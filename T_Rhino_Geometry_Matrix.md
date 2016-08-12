@@ -6,7 +6,7 @@ Represents an arbitrarily sized matrix of <a href="http://msdn2.microsoft.com/en
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Rhino.Geometry.Matrix<br />
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -88,6 +88,12 @@ Sets all values inside the matrix to zero.</td></tr></table>&nbsp;
 Adds two matrices and returns a new sum matrix.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Matrix_op_Multiply">Multiply</a></td><td>
 Multiplies two matrices and returns a new product matrix.</td></tr></table>&nbsp;
 <a href="#matrix-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

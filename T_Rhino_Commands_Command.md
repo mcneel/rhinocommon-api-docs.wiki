@@ -6,7 +6,7 @@ Defines a base class for all commands. This class is abstract.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Rhino.Commands.Command<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Rhino_Commands_SelCommand">Rhino.Commands.SelCommand</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Rhino_Commands_TransformCommand">Rhino.Commands.TransformCommand</a><br />
-**Namespace:**&nbsp;<a href="N_Rhino_Commands">Rhino.Commands</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Commands">Rhino.Commands</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -79,6 +79,12 @@ Called just before command.RunCommand().</td></tr><tr><td>![Public event](media/
 Called immediately after command.RunCommand().</td></tr><tr><td>![Public event](media/pubevent.gif "Public event")![Static member](media/static.gif "Static member")</td><td><a href="E_Rhino_Commands_Command_UndoRedo">UndoRedo</a></td><td>
 Used to monitor Rhino's built in undo/redo support.</td></tr></table>&nbsp;
 <a href="#command-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

@@ -3,7 +3,7 @@
 
 Row reduces a matrix to calculate rank and determinant.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -34,6 +34,12 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank
 
 ## Remarks
 The matrix itself is row reduced so that the result is an upper triangular matrix with 1's on the diagonal.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

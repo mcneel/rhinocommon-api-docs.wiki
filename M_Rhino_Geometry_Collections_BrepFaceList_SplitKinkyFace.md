@@ -3,7 +3,7 @@
 
 Splits a single face into G1 pieces.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -32,6 +32,12 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank
 
 ## Remarks
 This function leaves deleted stuff in the brep. Call Brep.Compact() to remove deleted stuff.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

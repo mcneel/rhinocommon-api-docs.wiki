@@ -3,7 +3,7 @@
 
 Removes a single particle from this system.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -24,6 +24,12 @@ Public Overridable Sub Remove (
 
 #### Parameters
 &nbsp;<dl><dt>particle</dt><dd>Type: <a href="T_Rhino_Geometry_Particle">Rhino.Geometry.Particle</a><br />The particle to be removed.</dd></dl>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

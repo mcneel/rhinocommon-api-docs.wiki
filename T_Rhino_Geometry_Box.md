@@ -3,21 +3,20 @@
 
 Represents the value of a plane and three intervals in an orthogonal, oriented box that is not necessarily parallel to the world Y, X, Z axes.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 [SerializableAttribute]
-public struct Box : IEpsilonComparable<Box>
+public struct Box
 ```
 
 **VB**<br />
 ``` VB
 <SerializableAttribute>
 Public Structure Box
-	Implements IEpsilonComparable(Of Box)
 ```
 
 The Box type exposes the following members.
@@ -78,6 +77,12 @@ Returns the fully qualified type name of this instance.
 Transforms this Box using a Transformation matrix. If the Transform does not preserve Similarity, the dimensions of the resulting box cannot be trusted.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Box_Union">Union</a></td><td>
 Constructs a union between this Box and the given point. This grows the box in directions so it contains the point.</td></tr></table>&nbsp;
 <a href="#box-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

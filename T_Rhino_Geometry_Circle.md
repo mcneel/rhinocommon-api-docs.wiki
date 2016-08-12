@@ -11,21 +11,20 @@ t -> center + cos(t)*radius*xaxis + sin(t)*radius*yaxis
 where center, xaxis and yaxis define the orthonormal frame of the circle plane.
 
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 [SerializableAttribute]
-public struct Circle : IEpsilonComparable<Circle>
+public struct Circle
 ```
 
 **VB**<br />
 ``` VB
 <SerializableAttribute>
 Public Structure Circle
-	Implements IEpsilonComparable(Of Circle)
 ```
 
 The Circle type exposes the following members.
@@ -74,8 +73,9 @@ Rotates the circle through a given angle.</td></tr><tr><td>![Public method](medi
 Rotates the circle through a given angle.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Circle_Rotate_2">Rotate(Double, Double, Vector3d)</a></td><td>
 Rotates the circle around an axis that starts at the base plane origin.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Circle_Rotate_3">Rotate(Double, Double, Vector3d, Point3d)</a></td><td>
 Rotates the circle around an axis that starts at the provided point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Circle_TangentAt">TangentAt</a></td><td>
-Circles use trigonometric parameterization: t -> center + cos(t)*radius*xaxis + sin(t)*radius*yaxis.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Circle_ToNurbsCurve">ToNurbsCurve</a></td><td>
-Constructs a nurbs curve representation of this circle. This amounts to the same as calling NurbsCurve.CreateFromCircle().</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/wb77sz3h" target="_blank">ToString</a></td><td>
+Circles use trigonometric parameterization: t -> center + cos(t)*radius*xaxis + sin(t)*radius*yaxis.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Circle_ToNurbsCurve">ToNurbsCurve()</a></td><td>
+Constructs a nurbs curve representation of this circle. This amounts to the same as calling NurbsCurve.CreateFromCircle().</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Circle_ToNurbsCurve_1">ToNurbsCurve(Int32, Int32)</a></td><td>
+Create a uniform non-ratonal cubic NURBS approximation of a circle.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/wb77sz3h" target="_blank">ToString</a></td><td>
 Returns the fully qualified type name of this instance.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/aey3s293" target="_blank">ValueType</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Circle_Transform">Transform</a></td><td>
 Transforms this circle using an xform matrix.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Circle_Translate">Translate</a></td><td>
@@ -86,6 +86,12 @@ Try to fit a circle to three curves using tangent relationships.</td></tr></tabl
 
 ## Remarks
 >An IsValid circle has positive radius and an IsValid plane defining the frame.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

@@ -3,7 +3,7 @@
 
 Compare two doubles for equality within some "epsilon" range
 
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -31,6 +31,12 @@ Public Shared Function EpsilonEquals (
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:Rhino.RhinoMath.EpsilonEquals(System.Double,System.Double,System.Double)"\]
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

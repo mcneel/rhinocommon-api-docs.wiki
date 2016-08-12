@@ -7,22 +7,21 @@ The first value <i>a</i> is the real part, while the rest multipies <i>i</i>, <i
 quaternion = a + bi + cj + dk
 
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 [SerializableAttribute]
-public struct Quaternion : IEquatable<Quaternion>, 
-	IEpsilonComparable<Quaternion>
+public struct Quaternion : IEquatable<Quaternion>
 ```
 
 **VB**<br />
 ``` VB
 <SerializableAttribute>
 Public Structure Quaternion
-	Implements IEquatable(Of Quaternion), IEpsilonComparable(Of Quaternion)
+	Implements IEquatable(Of Quaternion)
 ```
 
 The Quaternion type exposes the following members.
@@ -116,6 +115,12 @@ Multiplies (scales) all quaternion coefficients by a factor and returns a new qu
 Subtracts a quaternion from another one. 
 This computes the difference of each quaternion coefficient with its correspondant and returns a new result quaternion.</td></tr></table>&nbsp;
 <a href="#quaternion-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

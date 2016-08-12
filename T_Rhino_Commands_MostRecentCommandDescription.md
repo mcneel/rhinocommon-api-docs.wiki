@@ -6,7 +6,7 @@ Stores the macro and display string of the most recent command.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Rhino.Commands.MostRecentCommandDescription<br />
-**Namespace:**&nbsp;<a href="N_Rhino_Commands">Rhino.Commands</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Commands">Rhino.Commands</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -47,6 +47,12 @@ Creates a shallow copy of the current <a href="http://msdn2.microsoft.com/en-us/
 Returns a string that represents the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table>&nbsp;
 <a href="#mostrecentcommanddescription-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

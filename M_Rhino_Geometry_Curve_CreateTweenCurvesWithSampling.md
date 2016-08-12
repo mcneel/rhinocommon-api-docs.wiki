@@ -1,14 +1,17 @@
-# Curve.CreateTweenCurvesWithSampling Method 
+# Curve.CreateTweenCurvesWithSampling Method (Curve, Curve, Int32, Int32)
  
+
+**Note: This API is now obsolete.**
 
 Creates curves between two open or closed input curves. Use sample points method to make curves compatible. This is how the algorithm workd: Divides the two curves into an equal number of points, finds the midpoint between the corresponding points on the curves and interpolates the tween curve through those points. There is no matching of curves direction. Caller must match input curves direction before calling the function.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
+[ObsoleteAttribute("Use version that takes tolerance as input")]
 public static Curve[] CreateTweenCurvesWithSampling(
 	Curve curve0,
 	Curve curve1,
@@ -19,6 +22,7 @@ public static Curve[] CreateTweenCurvesWithSampling(
 
 **VB**<br />
 ``` VB
+<ObsoleteAttribute("Use version that takes tolerance as input")>
 Public Shared Function CreateTweenCurvesWithSampling ( 
 	curve0 As Curve,
 	curve1 As Curve,
@@ -34,8 +38,14 @@ Public Shared Function CreateTweenCurvesWithSampling (
 #### Return Value
 Type: <a href="T_Rhino_Geometry_Curve">Curve</a>[]<br />>An array of joint curves. This array can be empty.
 
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />Obsolete (compiler warning) in 6.0.16224.21491<br />
+
 ## See Also
 
 
 #### Reference
-<a href="T_Rhino_Geometry_Curve">Curve Class</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />
+<a href="T_Rhino_Geometry_Curve">Curve Class</a><br /><a href="Overload_Rhino_Geometry_Curve_CreateTweenCurvesWithSampling">CreateTweenCurvesWithSampling Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

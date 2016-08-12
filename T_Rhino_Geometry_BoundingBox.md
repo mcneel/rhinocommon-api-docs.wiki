@@ -5,7 +5,7 @@ Represents the value of two points in a bounding box defined by the two extreme 
 This box is therefore aligned to the world X, Y and Z axes.
 
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -27,7 +27,8 @@ The BoundingBox type exposes the following members.
 ## Constructors
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_BoundingBox__ctor_1">BoundingBox(IEnumerable(Point3d))</a></td><td>
 Constructs a boundingbox from a collection of points.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_BoundingBox__ctor">BoundingBox(Point3d, Point3d)</a></td><td>
-Constructs a new boundingbox from two corner points.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_BoundingBox__ctor_2">BoundingBox(Double, Double, Double, Double, Double, Double)</a></td><td>
+Constructs a new boundingbox from two corner points.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_BoundingBox__ctor_2">BoundingBox(IEnumerable(Point3d), Transform)</a></td><td>
+Constructs a boundingbox from a collection of points.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_BoundingBox__ctor_3">BoundingBox(Double, Double, Double, Double, Double, Double)</a></td><td>
 Constructs a boundingbox from numeric extremes.</td></tr></table>&nbsp;
 <a href="#boundingbox-structure">Back to Top</a>
 
@@ -81,6 +82,12 @@ Updates this BoundingBox to represent the union of itself and a point.</td></tr>
 Returns a new BoundingBox that represents the union of boxes a and b.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_BoundingBox_Union_2">Union(BoundingBox, Point3d)</a></td><td>
 Returns a new BoundingBox that represents the union of a bounding box and a point.</td></tr></table>&nbsp;
 <a href="#boundingbox-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

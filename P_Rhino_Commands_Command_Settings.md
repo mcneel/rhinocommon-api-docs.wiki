@@ -3,7 +3,7 @@
 
 Gets the settings of the command.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Commands">Rhino.Commands</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Commands">Rhino.Commands</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -21,6 +21,12 @@ Public ReadOnly Property Settings As PersistentSettings
 
 #### Property Value
 Type: <a href="T_Rhino_PersistentSettings">PersistentSettings</a>
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

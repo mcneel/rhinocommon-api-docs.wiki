@@ -11,7 +11,9 @@ Appends a face normal to the list of mesh face normals.</td></tr><tr><td>![Publi
 Appends a face normal to the list of mesh face normals.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceNormalList_AddFaceNormal_3">AddFaceNormal(Single, Single, Single)</a></td><td>
 Appends a face normal to the list of mesh face normals.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceNormalList_Clear">Clear</a></td><td>
 Clears the Face Normal list on the mesh.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceNormalList_ComputeFaceNormals">ComputeFaceNormals</a></td><td>
-Computes all the face normals for this mesh based on the physical shape of the mesh.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
+Computes all the face normals for this mesh based on the physical shape of the mesh.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceNormalList_Destroy">Destroy</a></td><td>
+Releases all memory allocated to store face normals. The list capacity will be 0 after this call. 
+Subsequent calls can add new items.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
 Determines whether the specified object is equal to the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td>
 Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.

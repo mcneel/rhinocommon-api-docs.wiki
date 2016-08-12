@@ -6,21 +6,20 @@ Provides access to the knot vector of a nurbs curve.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Rhino.Geometry.Collections.NurbsCurveKnotList<br />
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public sealed class NurbsCurveKnotList : IEnumerable<double>, 
-	IEpsilonComparable<NurbsCurveKnotList>, IEnumerable
+	IEnumerable
 ```
 
 **VB**<br />
 ``` VB
 Public NotInheritable Class NurbsCurveKnotList
-	Implements IEnumerable(Of Double), IEpsilonComparable(Of NurbsCurveKnotList), 
-	IEnumerable
+	Implements IEnumerable(Of Double), IEnumerable
 ```
 
 The NurbsCurveKnotList type exposes the following members.
@@ -49,12 +48,19 @@ Gets the <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_bl
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Collections_NurbsCurveKnotList_InsertKnot">InsertKnot(Double)</a></td><td>
 Inserts a knot and update control point locations. Does not change parameterization or locus of curve.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_NurbsCurveKnotList_InsertKnot_1">InsertKnot(Double, Int32)</a></td><td>
 Inserts a knot and update control point locations. Does not change parameterization or locus of curve.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_NurbsCurveKnotList_KnotMultiplicity">KnotMultiplicity</a></td><td>
-Get knot multiplicity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_NurbsCurveKnotList_SuperfluousKnot">SuperfluousKnot</a></td><td>
+Get knot multiplicity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_NurbsCurveKnotList_RemoveMultipleKnots">RemoveMultipleKnots</a></td><td>
+Remove multiple knots from this curve.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_NurbsCurveKnotList_SuperfluousKnot">SuperfluousKnot</a></td><td>
 Computes the knots that are superfluous because they are not used in NURBs evaluation. These make it appear so that the first and last curve spans are different from interior spans. 
 http://wiki.mcneel.com/developer/onsuperfluousknot</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td>
 Returns a string that represents the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table>&nbsp;
 <a href="#nurbscurveknotlist-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

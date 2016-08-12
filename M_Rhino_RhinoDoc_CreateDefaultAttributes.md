@@ -3,7 +3,7 @@
 
 Gets the default object attributes for this document. The attributes will be linked to the currently active layer and they will inherit the Document WireDensity setting.
 
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -92,6 +92,12 @@ if __name__ == "__main__":
     ObjectDecoration()
 ```
 
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

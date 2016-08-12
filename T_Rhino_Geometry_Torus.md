@@ -3,21 +3,20 @@
 
 Represents the value of a plane and two radii in a torus that is oriented in three-dimensional space.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 [SerializableAttribute]
-public struct Torus : IEpsilonComparable<Torus>
+public struct Torus
 ```
 
 **VB**<br />
 ``` VB
 <SerializableAttribute>
 Public Structure Torus
-	Implements IEpsilonComparable(Of Torus)
 ```
 
 The Torus type exposes the following members.
@@ -51,6 +50,12 @@ Convert this torus to a surface of revolution representation. This is synonymous
 Returns the fully qualified type name of this instance.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/aey3s293" target="_blank">ValueType</a>.)</td></tr></table>&nbsp;
 <a href="#torus-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

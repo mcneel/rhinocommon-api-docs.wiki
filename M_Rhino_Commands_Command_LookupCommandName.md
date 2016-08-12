@@ -3,7 +3,7 @@
 
 Returns the command name given a command ID.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Commands">Rhino.Commands</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Commands">Rhino.Commands</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -29,6 +29,12 @@ Public Shared Function LookupCommandName (
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The command name, or null on error.
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

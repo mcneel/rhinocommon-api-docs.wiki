@@ -1,14 +1,17 @@
-# Brep.CreateFromTaperedExtrude Method 
+# Brep.CreateFromTaperedExtrude Method (Curve, Double, Vector3d, Point3d, Double, ExtrudeCornerType)
  
+
+**Note: This API is now obsolete.**
 
 Extrude a curve to a taper making a brep (potentially more than 1)
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
+[ObsoleteAttribute("Use version that takes tolerance as input")]
 public static Brep[] CreateFromTaperedExtrude(
 	Curve curveToExtrude,
 	double distance,
@@ -21,6 +24,7 @@ public static Brep[] CreateFromTaperedExtrude(
 
 **VB**<br />
 ``` VB
+<ObsoleteAttribute("Use version that takes tolerance as input")>
 Public Shared Function CreateFromTaperedExtrude ( 
 	curveToExtrude As Curve,
 	distance As Double,
@@ -41,8 +45,14 @@ Type: <a href="T_Rhino_Geometry_Brep">Brep</a>[]<br />array of breps on success
 ## Remarks
 tolerances used are based on the active doc tolerance
 
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />Obsolete (compiler warning) in 6.0.16224.21491<br />
+
 ## See Also
 
 
 #### Reference
-<a href="T_Rhino_Geometry_Brep">Brep Class</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />
+<a href="T_Rhino_Geometry_Brep">Brep Class</a><br /><a href="Overload_Rhino_Geometry_Brep_CreateFromTaperedExtrude">CreateFromTaperedExtrude Overload</a><br /><a href="N_Rhino_Geometry">Rhino.Geometry Namespace</a><br />

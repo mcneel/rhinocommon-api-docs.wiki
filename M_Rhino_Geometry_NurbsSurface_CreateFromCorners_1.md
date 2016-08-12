@@ -5,7 +5,7 @@ Makes a surface from 4 corner points.
 This is the same as calling <a href="M_Rhino_Geometry_NurbsSurface_CreateFromCorners_2">CreateFromCorners(Point3d, Point3d, Point3d, Point3d, Double)</a> with tolerance 0.
 
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -116,6 +116,12 @@ doc.Objects.AddSurface(surface);
 doc.Views.Redraw();
 ```
 
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

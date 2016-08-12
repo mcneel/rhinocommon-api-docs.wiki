@@ -7,7 +7,7 @@ For a triangular face, this is the centroid or barycenter.
 For a quad, this is the avarage of four coner points.
 
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -31,6 +31,12 @@ Public Function GetFaceCenter (
 
 #### Return Value
 Type: <a href="T_Rhino_Geometry_Point3d">Point3d</a><br />The center point.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

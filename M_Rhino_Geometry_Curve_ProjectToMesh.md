@@ -3,7 +3,7 @@
 
 Projects a curve to a mesh using a direction and tolerance.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -33,6 +33,12 @@ Public Shared Function ProjectToMesh (
 
 #### Return Value
 Type: <a href="T_Rhino_Geometry_Curve">Curve</a>[]<br />A curve array.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

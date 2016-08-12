@@ -12,7 +12,9 @@ Adds a new vertex normal at the end of the list.</td></tr><tr><td>![Public metho
 Adds a new vertex normal at the end of the list.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexNormalList_AddRange">AddRange</a></td><td>
 Appends a collection of normal vectors.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexNormalList_Clear">Clear</a></td><td>
 Clears the vertex normal collection on the mesh.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexNormalList_ComputeNormals">ComputeNormals</a></td><td>
-Computes the vertex normals based on the physical shape of the mesh.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
+Computes the vertex normals based on the physical shape of the mesh.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexNormalList_Destroy">Destroy</a></td><td>
+Releases all memory allocated to store vertex normals. The list capacity will be 0 after this call. 
+Subsequent calls can add new items.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
 Determines whether the specified object is equal to the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td>
 Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.
@@ -50,7 +52,8 @@ If [index] is less than [Count], the existing vertex normal at [index] will be m
 If [index] equals [Count], a new vertex normal is appended to the end of the list.
 
 If [index] is larger than [Count], the function will return false.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexNormalList_SetNormals">SetNormals</a></td><td>
-Sets all normal vectors in one go. This method destroys the current normal array if it exists.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td>
+Sets all normal vectors in one go. This method destroys the current normal array if it exists.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexNormalList_ToFloatArray">ToFloatArray</a></td><td>
+Copies all vertex normals to a linear array of float in x,y,z order</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td>
 Returns a string that represents the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexNormalList_UnitizeNormals">UnitizeNormals</a></td><td>
 Unitizes all vertex normals.</td></tr></table>&nbsp;

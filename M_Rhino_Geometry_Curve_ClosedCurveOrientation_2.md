@@ -1,32 +1,38 @@
-# Curve.ClosedCurveOrientation Method (Vector3d)
+# Curve.ClosedCurveOrientation Method (Transform)
  
 
-Determines the orientation (counterclockwise or clockwise) of a closed, planar curve in a given plane. Only works with simple (no self intersections) closed, planar curves.
+Determines the orientation (counterclockwise or clockwise) of a closed, planar curve. Only works with simple (no self intersections) closed, planar curves.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public CurveOrientation ClosedCurveOrientation(
-	Vector3d upDirection
+	Transform xform
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Function ClosedCurveOrientation ( 
-	upDirection As Vector3d
+	xform As Transform
 ) As CurveOrientation
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>upDirection</dt><dd>Type: <a href="T_Rhino_Geometry_Vector3d">Rhino.Geometry.Vector3d</a><br />A vector that is considered "up".</dd></dl>
+&nbsp;<dl><dt>xform</dt><dd>Type: <a href="T_Rhino_Geometry_Transform">Rhino.Geometry.Transform</a><br />Transformation to map the curve to the world xy plane.</dd></dl>
 
 #### Return Value
-Type: <a href="T_Rhino_Geometry_CurveOrientation">CurveOrientation</a><br />The orientation of this curve with respect to a defined up direction.
+Type: <a href="T_Rhino_Geometry_CurveOrientation">CurveOrientation</a><br />The orientation of this curve in the world xy-plane.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

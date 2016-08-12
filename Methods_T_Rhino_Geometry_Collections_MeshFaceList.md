@@ -11,14 +11,17 @@ Appends a new triangular face to the end of the mesh face list.</td></tr><tr><td
 Appends a new quadragular face to the end of the mesh face list.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceList_AddFaces">AddFaces</a></td><td>
 Appends a list of faces to the end of the mesh face list.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceList_AdjacentFaces">AdjacentFaces</a></td><td>
 Gets all faces that share a topological edge with a given face.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceList_Clear">Clear</a></td><td>
-Clears the Face list on the mesh.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceList_ConvertQuadsToTriangles">ConvertQuadsToTriangles</a></td><td>
+Clears the Face list on the mesh.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceList_ConvertNonPlanarQuadsToTriangles">ConvertNonPlanarQuadsToTriangles</a></td><td>
+Splits non-planar quads into two triangles based on given params.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceList_ConvertQuadsToTriangles">ConvertQuadsToTriangles</a></td><td>
 Splits all quads along the short diagonal.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceList_ConvertTrianglesToQuads">ConvertTrianglesToQuads</a></td><td>
 Joins adjacent triangles into quads if the resulting quad is 'nice'.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceList_CullDegenerateFaces">CullDegenerateFaces</a></td><td>
 Attempts to removes degenerate faces from the mesh. 
 Degenerate faces are faces that contains such a combination of indices, that their final shape collapsed in a line or point.
 
 Before returning, this method also attempts to repair faces by juggling vertex indices.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceList_DeleteFaces">DeleteFaces</a></td><td>
-Removes a collection of faces from the mesh without affecting the remaining geometry.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
+Removes a collection of faces from the mesh without affecting the remaining geometry.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshFaceList_Destroy">Destroy</a></td><td>
+Releases all memory allocated to store faces. The list capacity will be 0 after this call. 
+Subsequent calls can add new items.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
 Determines whether the specified object is equal to the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td>
 Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.

@@ -5,23 +5,21 @@ Represents the four coordinates of a point in four-dimensional space.
 The W (fourth) dimension is often considered the weight of the point as seen in 3D space.
 
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 [SerializableAttribute]
-public struct Point4d : ISerializable, IEquatable<Point4d>, 
-	IEpsilonComparable<Point4d>
+public struct Point4d : ISerializable, IEquatable<Point4d>
 ```
 
 **VB**<br />
 ``` VB
 <SerializableAttribute>
 Public Structure Point4d
-	Implements ISerializable, IEquatable(Of Point4d), 
-	IEpsilonComparable(Of Point4d)
+	Implements ISerializable, IEquatable(Of Point4d)
 ```
 
 The Point4d type exposes the following members.
@@ -71,6 +69,12 @@ Multiplies two Point4d together, returning the dot (internal) product of the two
 Multiplies a point by a number.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point4d_op_Subtraction">Subtraction</a></td><td>
 Subtracts the second point from the first point.</td></tr></table>&nbsp;
 <a href="#point4d-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

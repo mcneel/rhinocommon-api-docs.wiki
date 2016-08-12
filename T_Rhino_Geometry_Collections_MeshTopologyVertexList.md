@@ -6,20 +6,23 @@ Provides access to the mesh topology vertices of a mesh. Topology vertices are s
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Rhino.Geometry.Collections.MeshTopologyVertexList<br />
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public class MeshTopologyVertexList : IEnumerable<Point3f>, 
-	IEnumerable
+	IEnumerable, IList<Point3f>, ICollection<Point3f>, 
+	IList, ICollection, IReadOnlyList<Point3f>, IReadOnlyCollection<Point3f>
 ```
 
 **VB**<br />
 ``` VB
 Public Class MeshTopologyVertexList
-	Implements IEnumerable(Of Point3f), IEnumerable
+	Implements IEnumerable(Of Point3f), IEnumerable, 
+	IList(Of Point3f), ICollection(Of Point3f), IList, 
+	ICollection, IReadOnlyList(Of Point3f), IReadOnlyCollection(Of Point3f)
 ```
 
 The MeshTopologyVertexList type exposes the following members.
@@ -32,7 +35,12 @@ Gets or sets the vertex at the given index. Setting a location adjusts all verti
 <a href="#meshtopologyvertexlist-class">Back to Top</a>
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedFaces">ConnectedFaces</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedEdge">ConnectedEdge</a></td><td>
+Gets a particular edge that is connected to a topological vertex. 
+Call TopologyVertices.SortVertices before this if you are interested in ordered edges.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedEdges">ConnectedEdges</a></td><td>
+Gets all edges that are connected to a given vertex. 
+Call TopologyVertices.SortVertices before this if you are interested in ordered edges.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedEdgesCount">ConnectedEdgesCount</a></td><td>
+Gets the count of edges that are connected to a given vertex.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedFaces">ConnectedFaces</a></td><td>
 Gets all faces that are connected to a given vertex.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedTopologyVertices">ConnectedTopologyVertices(Int32)</a></td><td>
 Gets all topological vertices that are connected to a given vertex.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedTopologyVertices_1">ConnectedTopologyVertices(Int32, Boolean)</a></td><td>
 Gets all topological vertices that are connected to a given vertex.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
@@ -56,6 +64,12 @@ Gets the topology vertex index for an existing mesh vertex in the mesh's VertexL
 Returns a string that represents the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table>&nbsp;
 <a href="#meshtopologyvertexlist-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

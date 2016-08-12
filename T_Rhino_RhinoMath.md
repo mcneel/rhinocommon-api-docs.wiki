@@ -6,7 +6,7 @@ Provides constants and static methods that are additional to <a href="http://msd
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Rhino.RhinoMath<br />
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -63,6 +63,12 @@ Gets the single precision floating point number that is considered 'unset' in Rh
 Gets the Rhino standard Unset value. Use this value rather than Double.NaN when a bogus floating point value is required.</td></tr><tr><td>![Public field](media/pubfield.gif "Public field")![Static member](media/static.gif "Static member")</td><td><a href="F_Rhino_RhinoMath_ZeroTolerance">ZeroTolerance</a></td><td>
 Gets the Zero Tolerance constant (1.0e-12).</td></tr></table>&nbsp;
 <a href="#rhinomath-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

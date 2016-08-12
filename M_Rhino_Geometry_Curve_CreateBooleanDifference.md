@@ -1,14 +1,17 @@
 # Curve.CreateBooleanDifference Method (Curve, Curve)
  
 
+**Note: This API is now obsolete.**
+
 Calculates the boolean difference between two closed, planar curves. Note, curves must be co-planar.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
+[ObsoleteAttribute("Use version that takes tolerance as input")]
 public static Curve[] CreateBooleanDifference(
 	Curve curveA,
 	Curve curveB
@@ -17,6 +20,7 @@ public static Curve[] CreateBooleanDifference(
 
 **VB**<br />
 ``` VB
+<ObsoleteAttribute("Use version that takes tolerance as input")>
 Public Shared Function CreateBooleanDifference ( 
 	curveA As Curve,
 	curveB As Curve
@@ -29,6 +33,12 @@ Public Shared Function CreateBooleanDifference (
 
 #### Return Value
 Type: <a href="T_Rhino_Geometry_Curve">Curve</a>[]<br />Result curves on success, empty array if no difference could be calculated.
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />Obsolete (compiler warning) in 6.0.16224.21491<br />
 
 ## See Also
 

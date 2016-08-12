@@ -15,7 +15,8 @@ The dimension is typically three. For parameter space trimming curves the dimens
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Curve_Domain">Domain</a></td><td>
 Gets or sets the domain of the curve.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepTrim_Edge">Edge</a></td><td>
-Brep edge this trim belongs to. This will be null for singular trims</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepTrim_Face">Face</a></td><td>
+Brep edge this trim belongs to. This will be null for singular trims</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepTrim_EndVertex">EndVertex</a></td><td>
+BrepVertex at end of trim</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepTrim_Face">Face</a></td><td>
 Brep face this trim belongs to</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_GeometryBase_HasBrepForm">HasBrepForm</a></td><td>
 Returns true if the Brep.TryConvertBrep function will be successful for this object
  (Inherited from <a href="T_Rhino_Geometry_GeometryBase">GeometryBase</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Runtime_CommonObject_HasUserData">HasUserData</a></td><td>
@@ -41,11 +42,14 @@ Evaluates point at the start of the curve.
 True if "this" is a curve is reversed from the "real" curve geometry
  (Inherited from <a href="T_Rhino_Geometry_CurveProxy">CurveProxy</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Curve_SpanCount">SpanCount</a></td><td>
 Gets the number of non-empty smooth (c-infinity) spans in the curve.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Curve_TangentAtEnd">TangentAtEnd</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepTrim_StartVertex">StartVertex</a></td><td>
+BrepVertex at start of trim</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Curve_TangentAtEnd">TangentAtEnd</a></td><td>
 Evaluate unit tangent vector at the end of the curve.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Curve_TangentAtStart">TangentAtStart</a></td><td>
 Evaluates the unit tangent vector at the start of the curve.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepTrim_TrimIndex">TrimIndex</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepTrim_TrimCurve">TrimCurve</a></td><td>
+Gets the Brep.Curves2D 2d curve geometry used by this trim, or null.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepTrim_TrimCurveIndex">TrimCurveIndex</a></td><td>
+Gets the Brep.Curves2D 2d curve index of the 2d curve geometry used by this trim, or -1.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepTrim_TrimIndex">TrimIndex</a></td><td>
 Gets the index of this trim in the Brep.Trims collection.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_BrepTrim_TrimType">TrimType</a></td><td>
 Type of trim</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Runtime_CommonObject_UserData">UserData</a></td><td>
 List of custom information that is attached to this class.

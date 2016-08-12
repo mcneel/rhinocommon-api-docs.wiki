@@ -26,7 +26,8 @@ Sets a specific control-point.</td></tr><tr><td>![Public method](media/pubmethod
 Sets a specific weighted control-point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Collections_NurbsCurvePointList_SetPoint_2">SetPoint(Int32, Double, Double, Double, Double)</a></td><td>
 Sets a specific control-point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td>
 Returns a string that represents the current object.
- (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table>&nbsp;
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_NurbsCurvePointList_ValidateSpacing">ValidateSpacing</a></td><td>
+Simple check of distance between adjacent control points</td></tr></table>&nbsp;
 <a href="#nurbscurvepointlist-methods">Back to Top</a>
 
 ## See Also

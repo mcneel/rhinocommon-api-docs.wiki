@@ -3,23 +3,21 @@
 
 Represents an immutable ray in three dimensions, using position and direction.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 [SerializableAttribute]
-public struct Ray3d : ISerializable, IEquatable<Ray3d>, 
-	IEpsilonComparable<Ray3d>
+public struct Ray3d : ISerializable, IEquatable<Ray3d>
 ```
 
 **VB**<br />
 ``` VB
 <SerializableAttribute>
 Public Structure Ray3d
-	Implements ISerializable, IEquatable(Of Ray3d), 
-	IEpsilonComparable(Of Ray3d)
+	Implements ISerializable, IEquatable(Of Ray3d)
 ```
 
 The Ray3d type exposes the following members.
@@ -56,6 +54,12 @@ Returns the fully qualified type name of this instance.
 Determines whether two Ray3d have equal values.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Ray3d_op_Inequality">Inequality</a></td><td>
 Determines whether two Ray3d have different values.</td></tr></table>&nbsp;
 <a href="#ray3d-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

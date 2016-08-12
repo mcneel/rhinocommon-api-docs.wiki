@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Rhino.Render.CachedTextureCoordinates.RemoveAt(System.Int32)"\]
 
-**Namespace:**&nbsp;<a href="N_Rhino_Render">Rhino.Render</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Render">Rhino.Render</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -27,6 +27,12 @@ Public Sub RemoveAt (
 
 #### Implements
 <a href="http://msdn2.microsoft.com/en-us/library/c93ab5c9" target="_blank">IList(T).RemoveAt(Int32)</a><br />
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

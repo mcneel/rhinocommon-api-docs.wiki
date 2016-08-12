@@ -13,7 +13,7 @@ You must reclaim all used unmanaged resources in both cases, and can use this ch
 
 Also, you must call the base virtual method within your overriding method.
 
- (Overrides <a href="M_Rhino_Runtime_CommonObject_Dispose_1">CommonObject.Dispose(Boolean)</a>.)</td></tr></table>&nbsp;
+ (Overrides <a href="M_Rhino_Geometry_GeometryBase_Dispose">GeometryBase.Dispose(Boolean)</a>.)</td></tr></table>&nbsp;
 <a href="#curve.dispose-method">Back to Top</a>
 
 ## See Also

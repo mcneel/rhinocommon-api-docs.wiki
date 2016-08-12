@@ -11,21 +11,21 @@ t -> center + cos(t)*radius*xaxis + sin(t)*radius*yaxis
 where xaxis and yaxis, (part of Circle.Plane) form an othonormal frame of the plane containing the circle.
 
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 [SerializableAttribute]
-public struct Arc : IEquatable<Arc>, IEpsilonComparable<Arc>
+public struct Arc : IEquatable<Arc>
 ```
 
 **VB**<br />
 ``` VB
 <SerializableAttribute>
 Public Structure Arc
-	Implements IEquatable(Of Arc), IEpsilonComparable(Of Arc)
+	Implements IEquatable(Of Arc)
 ```
 
 The Arc type exposes the following members.
@@ -80,8 +80,9 @@ Gets the <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_bl
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Arc_PointAt">PointAt</a></td><td>
 Gets the point at the given arc parameter.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Arc_Reverse">Reverse</a></td><td>
 Reverses the orientation of the arc. Changes the domain from [a,b] to [-b,-a].</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Arc_TangentAt">TangentAt</a></td><td>
-Gets the tangent at the given parameter.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Arc_ToNurbsCurve">ToNurbsCurve</a></td><td>
-Initializes a nurbs curve representation of this arc. This amounts to the same as calling NurbsCurve.CreateFromArc().</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/wb77sz3h" target="_blank">ToString</a></td><td>
+Gets the tangent at the given parameter.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Arc_ToNurbsCurve">ToNurbsCurve()</a></td><td>
+Initializes a nurbs curve representation of this arc. This amounts to the same as calling NurbsCurve.CreateFromArc().</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Arc_ToNurbsCurve_1">ToNurbsCurve(Int32, Int32)</a></td><td>
+Create a uniform non-ratonal cubic NURBS approximation of an arc.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/wb77sz3h" target="_blank">ToString</a></td><td>
 Returns the fully qualified type name of this instance.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/aey3s293" target="_blank">ValueType</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Arc_Transform">Transform</a></td><td>
 Transforms the arc using a Transformation matrix.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Arc_Trim">Trim</a></td><td>
@@ -93,6 +94,12 @@ Sets arc's angle domain (in radians) as a subdomain of the circle.</td></tr></ta
 Determines whether two arcs have equal values.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Arc_op_Inequality">Inequality</a></td><td>
 Determines whether two arcs have different values.</td></tr></table>&nbsp;
 <a href="#arc-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

@@ -8,7 +8,7 @@ Polylines are closed if start and end points coincide.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Rhino_Collections_RhinoList_1">Rhino.Collections.RhinoList</a>(<a href="T_Rhino_Geometry_Point3d">Point3d</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Rhino_Collections_Point3dList">Rhino.Collections.Point3dList</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rhino.Geometry.Polyline<br />
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -213,6 +213,12 @@ Sets the capacity to the actual number of elements in the List, if that number i
 Determines whether every element in the List matches the conditions defined by the specified predicate.
  (Inherited from <a href="T_Rhino_Collections_RhinoList_1">RhinoList(T)</a>.)</td></tr></table>&nbsp;
 <a href="#polyline-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

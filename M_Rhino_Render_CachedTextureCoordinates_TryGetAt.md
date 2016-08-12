@@ -3,7 +3,7 @@
 
 Use this method to iterate the cached texture coordinate array.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Render">Rhino.Render</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Render">Rhino.Render</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -33,6 +33,12 @@ Public Function TryGetAt (
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />Returns true if index is valid; otherwise returns false.
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

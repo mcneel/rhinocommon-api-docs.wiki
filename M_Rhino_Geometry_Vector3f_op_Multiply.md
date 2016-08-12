@@ -3,32 +3,38 @@
 
 Multiplies two <a href="T_Rhino_Geometry_Vector3f">Vector3f</a> together, returning the dot (internal) product of the two. This is not the cross product.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public static double operator *(
-	Vector3f vector1,
-	Vector3f vector2
+	Vector3f point1,
+	Vector3f point2
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Shared Operator * ( 
-	vector1 As Vector3f,
-	vector2 As Vector3f
+	point1 As Vector3f,
+	point2 As Vector3f
 ) As Double
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>vector1</dt><dd>Type: <a href="T_Rhino_Geometry_Vector3f">Rhino.Geometry.Vector3f</a><br />\[Missing <param name="vector1"/> documentation for "M:Rhino.Geometry.Vector3f.op_Multiply(Rhino.Geometry.Vector3f,Rhino.Geometry.Vector3f)"\]</dd><dt>vector2</dt><dd>Type: <a href="T_Rhino_Geometry_Vector3f">Rhino.Geometry.Vector3f</a><br />\[Missing <param name="vector2"/> documentation for "M:Rhino.Geometry.Vector3f.op_Multiply(Rhino.Geometry.Vector3f,Rhino.Geometry.Vector3f)"\]</dd></dl>
+&nbsp;<dl><dt>point1</dt><dd>Type: <a href="T_Rhino_Geometry_Vector3f">Rhino.Geometry.Vector3f</a><br />The first point.</dd><dt>point2</dt><dd>Type: <a href="T_Rhino_Geometry_Vector3f">Rhino.Geometry.Vector3f</a><br />The second point.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a><br />A value that results from the coordinatewise multiplication of point1 and point2.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

@@ -6,21 +6,20 @@ Provides access to the control points of a nurbs surface.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Rhino.Geometry.Collections.NurbsSurfacePointList<br />
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public sealed class NurbsSurfacePointList : IEnumerable<ControlPoint>, 
-	IEpsilonComparable<NurbsSurfacePointList>, IEnumerable
+	IEnumerable
 ```
 
 **VB**<br />
 ``` VB
 Public NotInheritable Class NurbsSurfacePointList
-	Implements IEnumerable(Of ControlPoint), IEpsilonComparable(Of NurbsSurfacePointList), 
-	IEnumerable
+	Implements IEnumerable(Of ControlPoint), IEnumerable
 ```
 
 The NurbsSurfacePointList type exposes the following members.
@@ -47,8 +46,15 @@ Gets the <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_bl
 Sets the control point at the given (u, v) index.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Collections_NurbsSurfacePointList_SetControlPoint_1">SetControlPoint(Int32, Int32, Point3d)</a></td><td>
 Sets the control point at the given (u, v) index.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td>
 Returns a string that represents the current object.
- (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table>&nbsp;
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_NurbsSurfacePointList_ValidateSpacing">ValidateSpacing</a></td><td>
+Simple check of distance between adjacent control points</td></tr></table>&nbsp;
 <a href="#nurbssurfacepointlist-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

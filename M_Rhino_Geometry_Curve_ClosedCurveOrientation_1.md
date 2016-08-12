@@ -1,32 +1,38 @@
-# Curve.ClosedCurveOrientation Method (Transform)
+# Curve.ClosedCurveOrientation Method (Plane)
  
 
-Determines the orientation (counterclockwise or clockwise) of a closed, planar curve. Only works with simple (no self intersections) closed, planar curves.
+Determines the orientation (counterclockwise or clockwise) of a closed, planar curve in a given plane. Only works with simple (no self intersections) closed, planar curves.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public CurveOrientation ClosedCurveOrientation(
-	Transform xform
+	Plane plane
 )
 ```
 
 **VB**<br />
 ``` VB
 Public Function ClosedCurveOrientation ( 
-	xform As Transform
+	plane As Plane
 ) As CurveOrientation
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>xform</dt><dd>Type: <a href="T_Rhino_Geometry_Transform">Rhino.Geometry.Transform</a><br />Transformation to map the curve to the world xy plane.</dd></dl>
+&nbsp;<dl><dt>plane</dt><dd>Type: <a href="T_Rhino_Geometry_Plane">Rhino.Geometry.Plane</a><br />The plane in which to solve the orientation.</dd></dl>
 
 #### Return Value
-Type: <a href="T_Rhino_Geometry_CurveOrientation">CurveOrientation</a><br />The orientation of this curve in the world xy-plane.
+Type: <a href="T_Rhino_Geometry_CurveOrientation">CurveOrientation</a><br />The orientation of this curve in the given plane.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

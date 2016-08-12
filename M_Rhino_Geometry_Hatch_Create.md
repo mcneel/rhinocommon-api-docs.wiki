@@ -1,14 +1,17 @@
 # Hatch.Create Method (Curve, Int32, Double, Double)
  
 
+**Note: This API is now obsolete.**
+
 Constructs an array of <a href="T_Rhino_Geometry_Hatch">hatches</a> from one curve.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
+[ObsoleteAttribute("Use version that takes a tolerance parameter instead")]
 public static Hatch[] Create(
 	Curve curve,
 	int hatchPatternIndex,
@@ -19,6 +22,7 @@ public static Hatch[] Create(
 
 **VB**<br />
 ``` VB
+<ObsoleteAttribute("Use version that takes a tolerance parameter instead")>
 Public Shared Function Create ( 
 	curve As Curve,
 	hatchPatternIndex As Integer,
@@ -160,6 +164,12 @@ if __name__=="__main__":
     HatchCurve()
 ```
 
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />Obsolete (compiler warning) in 6.0.16224.21491<br />
 
 ## See Also
 

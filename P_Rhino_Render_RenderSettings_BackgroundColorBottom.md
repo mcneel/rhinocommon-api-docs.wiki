@@ -3,7 +3,7 @@
 
 Gets or sets the background bottom color used in rendering.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Render">Rhino.Render</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Render">Rhino.Render</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -22,6 +22,12 @@ Public Property BackgroundColorBottom As Color
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">Color</a>
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

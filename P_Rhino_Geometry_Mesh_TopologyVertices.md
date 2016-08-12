@@ -5,7 +5,7 @@ Gets the <a href="T_Rhino_Geometry_Collections_MeshTopologyVertexList">MeshTopol
 This object stores vertex connectivity and the indices of vertices that were unified while computing the edge topology.
 
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -23,6 +23,12 @@ Public ReadOnly Property TopologyVertices As MeshTopologyVertexList
 
 #### Property Value
 Type: <a href="T_Rhino_Geometry_Collections_MeshTopologyVertexList">MeshTopologyVertexList</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

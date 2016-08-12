@@ -3,7 +3,7 @@
 
 Create a planar projection texture mapping
 
-**Namespace:**&nbsp;<a href="N_Rhino_Render">Rhino.Render</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Render">Rhino.Render</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -33,6 +33,12 @@ Public Shared Function CreatePlaneMapping (
 
 #### Return Value
 Type: <a href="T_Rhino_Render_TextureMapping">TextureMapping</a><br />TextureMapping instance if input is valid
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

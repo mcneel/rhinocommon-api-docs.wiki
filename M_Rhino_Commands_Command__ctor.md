@@ -3,7 +3,7 @@
 
 Default protected constructor. It only allows instantiation through subclassing.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Commands">Rhino.Commands</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Commands">Rhino.Commands</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -17,6 +17,12 @@ protected Command()
 Protected Sub New
 ```
 
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

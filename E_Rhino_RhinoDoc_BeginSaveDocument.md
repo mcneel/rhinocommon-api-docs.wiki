@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "E:Rhino.RhinoDoc.BeginSaveDocument"\]
 
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -20,6 +20,12 @@ Public Shared Event BeginSaveDocument As EventHandler(Of DocumentSaveEventArgs)
 
 #### Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/db0etb8x" target="_blank">System.EventHandler</a>(<a href="T_Rhino_DocumentSaveEventArgs">DocumentSaveEventArgs</a>)
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

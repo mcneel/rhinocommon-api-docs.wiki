@@ -3,7 +3,7 @@
 
 Represents an interval in one-dimensional space, that is defined as two extrema or bounds.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -11,7 +11,7 @@ Represents an interval in one-dimensional space, that is defined as two extrema 
 ``` C#
 [SerializableAttribute]
 public struct Interval : ISerializable, IEquatable<Interval>, 
-	IComparable<Interval>, IComparable, IEpsilonComparable<Interval>
+	IComparable<Interval>, IComparable
 ```
 
 **VB**<br />
@@ -19,7 +19,7 @@ public struct Interval : ISerializable, IEquatable<Interval>,
 <SerializableAttribute>
 Public Structure Interval
 	Implements ISerializable, IEquatable(Of Interval), 
-	IComparable(Of Interval), IComparable, IEpsilonComparable(Of Interval)
+	IComparable(Of Interval), IComparable
 ```
 
 The Interval type exposes the following members.
@@ -94,6 +94,12 @@ The lower bound has first evaluation priority.</td></tr><tr><td>![Public operato
 Shifts an interval by a specific amount (subtraction).</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Interval_op_Subtraction">Subtraction(Interval, Double)</a></td><td>
 Shifts an interval by a specific amount (subtraction).</td></tr></table>&nbsp;
 <a href="#interval-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

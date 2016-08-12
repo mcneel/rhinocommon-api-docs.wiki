@@ -5,7 +5,8 @@ The <a href="T_Rhino_Geometry_Mesh">Mesh</a> type exposes the following members.
 
 
 ## Properties
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Mesh_DisjointMeshCount">DisjointMeshCount</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Mesh_ComponentStates">ComponentStates</a></td><td>
+Gets access to the vertex hidden/visibility collection in this mesh. This is a runtime property and it is not saved in the 3dm file.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Mesh_DisjointMeshCount">DisjointMeshCount</a></td><td>
 Gets the number of disjoint (topologically unconnected) pieces in this mesh.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Mesh_FaceNormals">FaceNormals</a></td><td>
 Gets access to the face normal collection in this mesh.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Code example](media/CodeExample.png "Code example")</td><td><a href="P_Rhino_Geometry_Mesh_Faces">Faces</a></td><td>
 Gets access to the mesh face list.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_GeometryBase_HasBrepForm">HasBrepForm</a></td><td>
@@ -20,7 +21,15 @@ true if object can be accurately modified with "squishy" transformations like pr
 If true this object may not be modified. Any properties or functions that attempt to modify this object when it is set to "IsReadOnly" will throw a NotSupportedException.
  (Inherited from <a href="T_Rhino_Geometry_GeometryBase">GeometryBase</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Runtime_CommonObject_IsValid">IsValid</a></td><td>
 Tests an object to see if it is valid.
- (Inherited from <a href="T_Rhino_Runtime_CommonObject">CommonObject</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Code example](media/CodeExample.png "Code example")</td><td><a href="P_Rhino_Geometry_Mesh_Normals">Normals</a></td><td>
+ (Inherited from <a href="T_Rhino_Runtime_CommonObject">CommonObject</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Mesh_Ngons">Ngons</a></td><td>
+Gets access to the mesh ngon list. 
+Ngons represent groups of Faces (triangles + quads).
+
+Faces are used to tessellate an Ngon internally.
+
+When a triangle or quad is referenced in the Ngon list, it is no longer visualized and conceived as a single entity, but takes part of the Ngon.
+
+If you need to get access to both Ngons and the faces that are not referenced by Ngons, that is, all polygons that are visible in the mesh, then use the <a href="M_Rhino_Geometry_Mesh_GetNgonAndFacesEnumerable">GetNgonAndFacesEnumerable()</a> helper method.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Code example](media/CodeExample.png "Code example")</td><td><a href="P_Rhino_Geometry_Mesh_Normals">Normals</a></td><td>
 Gets access to the vertex normal collection in this mesh.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_GeometryBase_ObjectType">ObjectType</a></td><td>
 Useful for switch statements that need to differentiate between basic object types like points, curves, surfaces, and so on.
  (Inherited from <a href="T_Rhino_Geometry_GeometryBase">GeometryBase</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Mesh_PartitionCount">PartitionCount</a></td><td>

@@ -3,7 +3,7 @@
 
 Represents the two coordinates of a point in two-dimensional space, using <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">Single</a>-precision floating point numbers.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -11,7 +11,7 @@ Represents the two coordinates of a point in two-dimensional space, using <a hre
 ``` C#
 [SerializableAttribute]
 public struct Point2f : IEquatable<Point2f>, 
-	IComparable<Point2f>, IComparable, IEpsilonFComparable<Point2f>
+	IComparable<Point2f>, IComparable
 ```
 
 **VB**<br />
@@ -19,7 +19,7 @@ public struct Point2f : IEquatable<Point2f>,
 <SerializableAttribute>
 Public Structure Point2f
 	Implements IEquatable(Of Point2f), IComparable(Of Point2f), 
-	IComparable, IEpsilonFComparable(Of Point2f)
+	IComparable
 ```
 
 The Point2f type exposes the following members.
@@ -58,7 +58,8 @@ Constructs the string representation for the current point.
 
 ## Operators
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point2f_op_Equality">Equality</a></td><td>
-Determines whether two Point2f have equal values.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point2f_op_GreaterThan">GreaterThan</a></td><td>
+Determines whether two Point2f have equal values.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point2f_op_Explicit">Explicit(Point2d to Point2f)</a></td><td>
+Converts a double-precision point in a single-precision point. Needs explicit casting to help retain precision.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point2f_op_GreaterThan">GreaterThan</a></td><td>
 Determines whether the first specified Point2f comes after (has superior sorting value than) the second point. 
 Coordinates evaluation priority is first X, then Y.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point2f_op_GreaterThanOrEqual">GreaterThanOrEqual</a></td><td>
 Determines whether the first specified Point2f comes after (has superior sorting value than) the second point, or it is equal to it. 
@@ -69,6 +70,12 @@ Coordinates evaluation priority is first X, then Y.</td></tr><tr><td>![Public op
 Determines whether the first specified Point2f comes before (has inferior sorting value than) the second point, or it is equal to it. 
 Coordinates evaluation priority is first X, then Y.</td></tr></table>&nbsp;
 <a href="#point2f-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

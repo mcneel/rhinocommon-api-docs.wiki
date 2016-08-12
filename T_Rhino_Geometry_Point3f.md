@@ -3,7 +3,7 @@
 
 Represents the three coordinates of a point in three-dimensional space, using <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">Single</a>-precision floating point numbers.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -11,7 +11,7 @@ Represents the three coordinates of a point in three-dimensional space, using <a
 ``` C#
 [SerializableAttribute]
 public struct Point3f : IEquatable<Point3f>, 
-	IComparable<Point3f>, IComparable, IEpsilonFComparable<Point3f>
+	IComparable<Point3f>, IComparable
 ```
 
 **VB**<br />
@@ -19,7 +19,7 @@ public struct Point3f : IEquatable<Point3f>,
 <SerializableAttribute>
 Public Structure Point3f
 	Implements IEquatable(Of Point3f), IComparable(Of Point3f), 
-	IComparable, IEpsilonFComparable(Of Point3f)
+	IComparable
 ```
 
 The Point3f type exposes the following members.
@@ -62,8 +62,10 @@ result = transformation*point</td></tr></table>&nbsp;
 <a href="#point3f-structure">Back to Top</a>
 
 ## Operators
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3f_op_Equality">Equality</a></td><td>
-Determines whether two points have equal values.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3f_op_GreaterThan">GreaterThan</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3f_op_Addition">Addition</a></td><td>
+Adds a point to another point.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3f_op_Equality">Equality</a></td><td>
+Determines whether two points have equal values.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3f_op_Explicit">Explicit(Point3d to Point3f)</a></td><td>
+Converts a double-precision point in a single-precision point. Needs explicit casting to help retain precision.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3f_op_GreaterThan">GreaterThan</a></td><td>
 Determines whether the first specified point comes after (has superior sorting value than) the second point. 
 Coordinates evaluation priority is first X, then Y, then Z.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3f_op_GreaterThanOrEqual">GreaterThanOrEqual</a></td><td>
 Determines whether the first specified point comes after (has superior sorting value than) the second point, or it is equal to it. 
@@ -72,9 +74,17 @@ Determines whether two points have different values.</td></tr><tr><td>![Public o
 Determines whether the first specified point comes before (has inferior sorting value than) the second point. 
 Coordinates evaluation priority is first X, then Y, then Z.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3f_op_LessThanOrEqual">LessThanOrEqual</a></td><td>
 Determines whether the first specified point comes before (has inferior sorting value than) the second point, or it is equal to it. 
-Coordinates evaluation priority is first X, then Y, then Z.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3f_op_Subtraction">Subtraction</a></td><td>
+Coordinates evaluation priority is first X, then Y, then Z.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3f_op_Multiply_1">Multiply(Single, Point3f)</a></td><td>
+Multiplies a point by a factor.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3f_op_Multiply">Multiply(Point3f, Single)</a></td><td>
+Multiplies a point by a factor.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3f_op_Subtraction">Subtraction</a></td><td>
 Subtracts a point from another point.</td></tr></table>&nbsp;
 <a href="#point3f-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

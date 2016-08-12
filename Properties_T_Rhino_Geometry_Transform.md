@@ -7,7 +7,8 @@ The <a href="T_Rhino_Geometry_Transform">Transform</a> type exposes the followin
 ## Properties
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_Determinant">Determinant</a></td><td>
 The determinant of this 4x4 matrix.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_Geometry_Transform_Identity">Identity</a></td><td>
-Gets a new identity transform matrix. An identity matrix defines no transformation.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_IsValid">IsValid</a></td><td>
+Gets a new identity transform matrix. An identity matrix defines no transformation.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_IsIdentity">IsIdentity</a></td><td>
+Return true if this Transform is the identity transform</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_IsValid">IsValid</a></td><td>
 Gets a value indicating whether or not this Transform is a valid matrix. A valid transform matrix is not allowed to have any invalid numbers.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_Item">Item</a></td><td>
 Gets or sets the matrix value at the given row and column indixes.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_M00">M00</a></td><td>
 Gets or sets this[0,0].</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_M01">M01</a></td><td>

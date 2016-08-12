@@ -6,7 +6,7 @@ Provides static methods for the computation of intersections, projections, secti
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Rhino.Geometry.Intersect.Intersection<br />
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Intersect">Rhino.Geometry.Intersect</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Intersect">Rhino.Geometry.Intersect</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -30,7 +30,8 @@ Intersects a Brep with an (infinite) plane.</td></tr><tr><td>![Public method](me
 Intersects a Brep and a Surface.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Intersect_Intersection_CurveBrep">CurveBrep</a></td><td>
 Intersects a curve with a Brep. This function returns the 3D points of intersection and 3D overlap curves. If an error occurs while processing overlap curves, this function will return false, but it will still provide partial results.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Intersect_Intersection_CurveBrepFace">CurveBrepFace</a></td><td>
 Intersects a curve with a Brep face.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Intersect_Intersection_CurveCurve">CurveCurve</a></td><td>
-Finds the intersections between two curves.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Intersect_Intersection_CurvePlane">CurvePlane</a></td><td>
+Finds the intersections between two curves.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Intersect_Intersection_CurveLine">CurveLine</a></td><td>
+Intersects a curve and an infinite line.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Intersect_Intersection_CurvePlane">CurvePlane</a></td><td>
 Intersects a curve with an (infinite) plane.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Intersect_Intersection_CurveSelf">CurveSelf</a></td><td>
 Finds the places where a curve intersects itself.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Intersect_Intersection_CurveSurface_1">CurveSurface(Curve, Surface, Double, Double)</a></td><td>
 Intersects a curve and a surface.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Intersect_Intersection_CurveSurface">CurveSurface(Curve, Interval, Surface, Double, Double)</a></td><td>
@@ -63,6 +64,12 @@ Computes point intersections that occur when shooting a ray to a collection of s
 Intersects two spheres using exact calculations.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Intersect_Intersection_SurfaceSurface">SurfaceSurface</a></td><td>
 Intersects two Surfaces.</td></tr></table>&nbsp;
 <a href="#intersection-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

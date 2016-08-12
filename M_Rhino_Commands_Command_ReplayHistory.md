@@ -7,7 +7,7 @@ In order to make this function work, you will likely need to grab the Result pro
 You should NOT use any document AddX() or ReplaceX() functions, as they will break history.
 
 
-**Namespace:**&nbsp;<a href="N_Rhino_Commands">Rhino.Commands</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Commands">Rhino.Commands</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -33,6 +33,12 @@ Protected Overridable Function ReplayHistory (
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />true if the operation succeeded. 
 The default implementation always returns false.
 
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

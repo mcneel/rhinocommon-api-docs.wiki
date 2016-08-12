@@ -3,7 +3,7 @@
 
 Represents the three components of a vector in three-dimensional space, using <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a>-precision floating point numbers.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -11,7 +11,7 @@ Represents the three components of a vector in three-dimensional space, using <a
 ``` C#
 [SerializableAttribute]
 public struct Vector3d : ISerializable, IEquatable<Vector3d>, 
-	IComparable<Vector3d>, IComparable, IEpsilonComparable<Vector3d>
+	IComparable<Vector3d>, IComparable
 ```
 
 **VB**<br />
@@ -19,7 +19,7 @@ public struct Vector3d : ISerializable, IEquatable<Vector3d>,
 <SerializableAttribute>
 Public Structure Vector3d
 	Implements ISerializable, IEquatable(Of Vector3d), 
-	IComparable(Of Vector3d), IComparable, IEpsilonComparable(Of Vector3d)
+	IComparable(Of Vector3d), IComparable
 ```
 
 The Vector3d type exposes the following members.
@@ -101,7 +101,8 @@ Unitizes the vector in place. A unit vector has length 1 unit.
 An invalid or zero length vector cannot be unitized.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Vector3d_VectorAngle">VectorAngle(Vector3d, Vector3d)</a></td><td>
 Compute the angle between two vectors. 
 This operation is commutative.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Vector3d_VectorAngle_1">VectorAngle(Vector3d, Vector3d, Plane)</a></td><td>
-Computes the angle on a plane between two vectors.</td></tr></table>&nbsp;
+Computes the angle on a plane between two vectors.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Vector3d_VectorAngle_2">VectorAngle(Vector3d, Vector3d, Vector3d)</a></td><td>
+Computes the angle of v1, v2 with a normal vector.</td></tr></table>&nbsp;
 <a href="#vector3d-structure">Back to Top</a>
 
 ## Operators
@@ -125,6 +126,12 @@ Multiplies a vector by a number, having the effect of scaling it.</td></tr><tr><
 Subtracts the second vector from the first one.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Vector3d_op_UnaryNegation">UnaryNegation</a></td><td>
 Computes the opposite vector.</td></tr></table>&nbsp;
 <a href="#vector3d-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

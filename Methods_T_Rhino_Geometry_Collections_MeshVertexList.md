@@ -13,10 +13,28 @@ Adds a new vertex to the end of the Vertex list.</td></tr><tr><td>![Public metho
 Adds a series of new vertices to the end of the vertex list. 
 This overload accepts double-precision points.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexList_AddVertices_1">AddVertices(IEnumerable(Point3f))</a></td><td>
 Adds a series of new vertices to the end of the vertex list. 
-This overload accepts single-precision points.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexList_Clear">Clear</a></td><td>
+This overload accepts single-precision points.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexList_Align_1">Align(Double, IEnumerable(Boolean))</a></td><td>
+Moves mesh vertices that belong to naked edges to neighboring vertices, within the specified distance. 
+This forces unaligned mesh vertices to the same location and is helpful to clean meshes for 3D printing.
+
+See the 
+```
+_AlignMeshVertices
+```
+ Rhino command for more information.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexList_Align">Align(IEnumerable(Mesh), Double, IEnumerable(IEnumerable(Boolean)))</a></td><td>
+Moves mesh vertices that belong to naked edges to neighboring vertices, within the specified distance. 
+This forces unaligned mesh vertices to the same location and is helpful to clean meshes for 3D printing.
+
+See the 
+```
+_AlignMeshVertices
+```
+ Rhino command for more information.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexList_Clear">Clear</a></td><td>
 Clears the Vertex list on the mesh.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexList_CombineIdentical">CombineIdentical</a></td><td>
 Merges identical vertices.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexList_CullUnused">CullUnused</a></td><td>
-Removes all vertices that are currently not used by the Face list.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
+Removes all vertices that are currently not used by the Face list.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexList_Destroy">Destroy</a></td><td>
+Releases all memory allocated to store faces. The list capacity will be 0 after this call. 
+Subsequent calls can add new items.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
 Determines whether the specified object is equal to the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td>
 Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.

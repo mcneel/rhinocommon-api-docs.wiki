@@ -3,7 +3,7 @@
 
 If licenseType is a beta license, returns true. A beta license grants full use of the product during the pre-release development period.
 
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -27,6 +27,12 @@ Public Shared Function IsInstallationBeta (
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />true if licenseType is a beta license. false otherwise
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

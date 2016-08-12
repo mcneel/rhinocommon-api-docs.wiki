@@ -3,7 +3,7 @@
 
 Compute the line at the given angle parameter. This line will be degenerate if the cylinder is infite.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -27,6 +27,12 @@ Public Function LineAt (
 
 #### Return Value
 Type: <a href="T_Rhino_Geometry_Line">Line</a><br />\[Missing <returns> documentation for "M:Rhino.Geometry.Cylinder.LineAt(System.Double)"\]
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

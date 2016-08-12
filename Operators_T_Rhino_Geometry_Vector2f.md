@@ -15,7 +15,8 @@ Determines whether two vectors have different values.</td></tr><tr><td>![Public 
 Determines whether the first specified vector comes before (has inferior sorting value than) the second vector. 
 Components have decreasing evaluation priority: first X, then Y.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Vector2f_op_LessThanOrEqual">LessThanOrEqual</a></td><td>
 Determines whether the first specified vector comes before (has inferior sorting value than) the second vector, or it is equal to it. 
-Components have decreasing evaluation priority: first X, then Y.</td></tr></table>&nbsp;
+Components have decreasing evaluation priority: first X, then Y.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Vector2f_op_Multiply">Multiply</a></td><td>
+Multiplies two <a href="T_Rhino_Geometry_Vector2f">Vector2f</a> together, returning the dot (internal) product of the two.</td></tr></table>&nbsp;
 <a href="#vector2f-operators">Back to Top</a>
 
 ## See Also

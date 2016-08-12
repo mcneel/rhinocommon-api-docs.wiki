@@ -10,7 +10,9 @@ Adds a new vertex color to the end of the color list.</td></tr><tr><td>![Public 
 Adds a new vertex color to the end of the color list.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexColorList_AppendColors">AppendColors</a></td><td>
 Appends a collection of colors to the vertex color list. For the Mesh to be valid, the number of colors must match the number of vertices.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexColorList_Clear">Clear</a></td><td>
 Clears the vertex color list on the mesh.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexColorList_CreateMonotoneMesh">CreateMonotoneMesh</a></td><td>
-Constructs a valid vertex color list consisting of a single color.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
+Constructs a valid vertex color list consisting of a single color.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexColorList_Destroy">Destroy</a></td><td>
+Releases all memory allocated to store vertex colors. The list capacity will be 0 after this call. 
+Subsequent calls can add new items.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
 Determines whether the specified object is equal to the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td>
 Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.

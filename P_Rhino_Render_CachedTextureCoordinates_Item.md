@@ -3,7 +3,7 @@
 
 Gets the element at the specified index. Never call the set method, it will always throw a NotSupportedException because this list is read-only.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Render">Rhino.Render</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Render">Rhino.Render</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -35,6 +35,12 @@ Type: <a href="T_Rhino_Geometry_Point3d">Point3d</a><br />The element at the spe
 
 ## Exceptions
 &nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/8a7a4e64" target="_blank">NotSupportedException</a></td><td>IList implementation, this list is always read-only so calling the set method will always cause a NotSupportedException to be thrown.</td></tr></table>
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

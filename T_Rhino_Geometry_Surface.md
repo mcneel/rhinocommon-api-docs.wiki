@@ -8,7 +8,7 @@ A surface represents an entity that can be all visited by providing two independ
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Rhino_Runtime_CommonObject">Rhino.Runtime.CommonObject</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Rhino_Geometry_GeometryBase">Rhino.Geometry.GeometryBase</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rhino.Geometry.Surface<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#inheritance-hierarchy" />
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -66,11 +66,13 @@ If this piece of geometry is a component in something larger, like a BrepEdge in
 Assigns a parent object and a subobject index to this.
  (Inherited from <a href="T_Rhino_Runtime_CommonObject">CommonObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Surface_CreateExtrusion">CreateExtrusion</a></td><td>
 Constructs a surface by extruding a curve along a vector.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Surface_CreateExtrusionToPoint">CreateExtrusionToPoint</a></td><td>
-Constructs a surface by extruding a curve to a point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Surface_CreatePeriodicSurface">CreatePeriodicSurface</a></td><td>
+Constructs a surface by extruding a curve to a point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Surface_CreatePeriodicSurface">CreatePeriodicSurface(Surface, Int32)</a></td><td>
+Constructs a periodic surface from a base surface and a direction.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Surface_CreatePeriodicSurface_1">CreatePeriodicSurface(Surface, Int32, Boolean)</a></td><td>
 Constructs a periodic surface from a base surface and a direction.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Surface_CreateRollingBallFillet_1">CreateRollingBallFillet(Surface, Surface, Double, Double)</a></td><td>
 Constructs a rolling ball fillet between two surfaces.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Surface_CreateRollingBallFillet">CreateRollingBallFillet(Surface, Point2d, Surface, Point2d, Double, Double)</a></td><td>
 Constructs a rolling ball fillet between two surfaces.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Surface_CreateRollingBallFillet_2">CreateRollingBallFillet(Surface, Boolean, Surface, Boolean, Double, Double)</a></td><td>
-Constructs a rolling ball fillet between two surfaces.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Surface_CurvatureAt">CurvatureAt</a></td><td>
+Constructs a rolling ball fillet between two surfaces.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Surface_CreateSoftEditSurface">CreateSoftEditSurface</a></td><td>
+Creates a soft edited surface from an exising surface using a smooth field of influence.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Surface_CurvatureAt">CurvatureAt</a></td><td>
 Computes the curvature at the given UV coordinate.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Surface_Degree">Degree</a></td><td>
 Returns the maximum algebraic degree of any span (or a good estimate if curve spans are not algebraic).</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Runtime_CommonObject_Dispose">Dispose()</a></td><td>
 Actively reclaims unmanaged resources that this instance uses.
@@ -93,7 +95,9 @@ If you want to keep a copy of this class around by holding onto it in a variable
 Determines whether the specified object is equal to the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Surface_Evaluate">Evaluate</a></td><td>
 Evaluates a surface mathematically.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Surface_Extend">Extend</a></td><td>
-Extends an untrimmed surface along one edge.</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_Rhino_Runtime_CommonObject_Finalize">Finalize</a></td><td>
+Extends an untrimmed surface along one edge.</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize()</a></td><td>
+Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_Rhino_Runtime_CommonObject_Finalize">Finalize()</a></td><td>
 Passively reclaims unmanaged resources when the class user did not explicitly call Dispose().
  (Inherited from <a href="T_Rhino_Runtime_CommonObject">CommonObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Surface_Fit">Fit</a></td><td>
 Fits a new surface through an existing surface.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Surface_FrameAt">FrameAt</a></td><td>
@@ -203,6 +207,12 @@ Test a surface to see if it is a portion of a sphere and return the sphere.</td>
 Tests a surface to see if it is a portion of a torus within RhinoMath.ZeroTolerance and returns the torus.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Surface_TryGetTorus_1">TryGetTorus(Torus, Double)</a></td><td>
 Tests a surface to see if it is a portion of a torus and returns the torus.</td></tr></table>&nbsp;
 <a href="#surface-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

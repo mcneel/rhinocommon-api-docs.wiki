@@ -3,7 +3,7 @@
 
 Materials in the document.
 
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -21,6 +21,12 @@ Public ReadOnly Property Materials As MaterialTable
 
 #### Property Value
 Type: <a href="T_Rhino_DocObjects_Tables_MaterialTable">MaterialTable</a>
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

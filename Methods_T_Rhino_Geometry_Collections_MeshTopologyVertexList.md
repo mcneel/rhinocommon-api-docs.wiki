@@ -5,7 +5,12 @@ The <a href="T_Rhino_Geometry_Collections_MeshTopologyVertexList">MeshTopologyVe
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedFaces">ConnectedFaces</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedEdge">ConnectedEdge</a></td><td>
+Gets a particular edge that is connected to a topological vertex. 
+Call TopologyVertices.SortVertices before this if you are interested in ordered edges.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedEdges">ConnectedEdges</a></td><td>
+Gets all edges that are connected to a given vertex. 
+Call TopologyVertices.SortVertices before this if you are interested in ordered edges.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedEdgesCount">ConnectedEdgesCount</a></td><td>
+Gets the count of edges that are connected to a given vertex.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedFaces">ConnectedFaces</a></td><td>
 Gets all faces that are connected to a given vertex.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedTopologyVertices">ConnectedTopologyVertices(Int32)</a></td><td>
 Gets all topological vertices that are connected to a given vertex.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshTopologyVertexList_ConnectedTopologyVertices_1">ConnectedTopologyVertices(Int32, Boolean)</a></td><td>
 Gets all topological vertices that are connected to a given vertex.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>

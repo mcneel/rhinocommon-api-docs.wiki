@@ -3,7 +3,7 @@
 
 Gets the product installation type, as seen in Rhino's ABOUT dialog box.
 
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -21,6 +21,12 @@ Public Shared ReadOnly Property InstallationType As Installation
 
 #### Property Value
 Type: <a href="T_Rhino_ApplicationSettings_Installation">Installation</a>
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

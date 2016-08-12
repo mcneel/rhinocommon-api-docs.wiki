@@ -1,14 +1,17 @@
 # Curve.Split Method (Brep, Double)
  
 
+**Note: This API is now obsolete.**
+
 Splits a curve into pieces using a polysurface.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
+[ObsoleteAttribute("Use version that takes an angle tolerance")]
 public Curve[] Split(
 	Brep cutter,
 	double tolerance
@@ -17,6 +20,7 @@ public Curve[] Split(
 
 **VB**<br />
 ``` VB
+<ObsoleteAttribute("Use version that takes an angle tolerance")>
 Public Function Split ( 
 	cutter As Brep,
 	tolerance As Double
@@ -29,6 +33,12 @@ Public Function Split (
 
 #### Return Value
 Type: <a href="T_Rhino_Geometry_Curve">Curve</a>[]<br />An array of curves. This array can be empty.
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />Obsolete (compiler warning) in 6.0.16224.21491<br />
 
 ## See Also
 

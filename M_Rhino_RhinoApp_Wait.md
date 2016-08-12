@@ -3,7 +3,7 @@
 
 Pauses to keep Windows message pump alive so views will update and windows will repaint.
 
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -17,6 +17,12 @@ public static void Wait()
 Public Shared Sub Wait
 ```
 
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

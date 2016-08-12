@@ -5,7 +5,7 @@ Represents the values in a 4x4 transform matrix.
 This is parallel to C++ ON_Xform.
 
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -34,7 +34,8 @@ Initializes a new transform matrix with a specified value along the diagonal.</t
 ## Properties
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_Determinant">Determinant</a></td><td>
 The determinant of this 4x4 matrix.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_Geometry_Transform_Identity">Identity</a></td><td>
-Gets a new identity transform matrix. An identity matrix defines no transformation.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_IsValid">IsValid</a></td><td>
+Gets a new identity transform matrix. An identity matrix defines no transformation.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_IsIdentity">IsIdentity</a></td><td>
+Return true if this Transform is the identity transform</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_IsValid">IsValid</a></td><td>
 Gets a value indicating whether or not this Transform is a valid matrix. A valid transform matrix is not allowed to have any invalid numbers.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_Item">Item</a></td><td>
 Gets or sets the matrix value at the given row and column indixes.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_M00">M00</a></td><td>
 Gets or sets this[0,0].</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Transform_M01">M01</a></td><td>
@@ -74,7 +75,8 @@ Constructs a new Mirror transformation.</td></tr><tr><td>![Public method](media/
 Create mirror transformation matrix The mirror transform maps a point Q to Q - (2*(Q-P)oN)*N, where P = pointOnMirrorPlane and N = normalToMirrorPlane.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Transform_Multiply">Multiply</a></td><td>
 Multiplies (combines) two transformations. 
 This is the same as the * operator between two transformations.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Transform_PlanarProjection">PlanarProjection</a></td><td>
-Constructs a projection transformation.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Transform_PlaneToPlane">PlaneToPlane</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Transform_Rotation_2">Rotation(Double, Point3d)</a></td><td>
+Constructs a projection transformation.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Transform_PlaneToPlane">PlaneToPlane</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Transform_ProjectAlong">ProjectAlong</a></td><td>
+Construct a projection onto a plane along a specific direction.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Transform_Rotation_2">Rotation(Double, Point3d)</a></td><td>
 Constructs a new rotation transformation with specified angle and rotation center.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Transform_Rotation_3">Rotation(Double, Vector3d, Point3d)</a></td><td>
 Constructs a new rotation transformation with specified angle, rotation center and rotation axis.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Transform_Rotation">Rotation(Vector3d, Vector3d, Point3d)</a></td><td>
 Constructs a new rotation transformation with start and end directions and rotation center.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Transform_Rotation_4">Rotation(Double, Double, Vector3d, Point3d)</a></td><td>
@@ -102,6 +104,12 @@ Multiplies a transformation by a point and gets a new point.</td></tr><tr><td>![
 Multiplies (combines) two transformations.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Transform_op_Multiply_2">Multiply(Transform, Vector3d)</a></td><td>
 Multiplies a transformation by a vector and gets a new vector.</td></tr></table>&nbsp;
 <a href="#transform-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

@@ -3,7 +3,7 @@
 
 Searches the locations where the distance from <i>the first mesh</i> to <i>a mesh in the second set</i> of meshes is less than the provided value.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Intersect">Rhino.Geometry.Intersect</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Intersect">Rhino.Geometry.Intersect</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -33,6 +33,12 @@ Public Shared Function Search (
 
 #### Return Value
 Type: <a href="T_Rhino_Geometry_Intersect_MeshClash">MeshClash</a>[]<br />An array of clash objects.
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

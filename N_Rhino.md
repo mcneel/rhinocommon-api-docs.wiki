@@ -1,7 +1,7 @@
 # Rhino Namespace
  
 
-The Rhino namespace contains fundamental types that define commonly-used value types and classes used in Rhino. <p />Base namespace where we put classes that we couldn't figure out any good spot to put them.
+The Rhino namespace contains fundamental types that define commonly-used value types and classes used in Rhino.
 
 
 ## Classes

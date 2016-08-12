@@ -6,27 +6,31 @@ Provides access to the vertex colors of a mesh object.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Rhino.Geometry.Collections.MeshVertexColorList<br />
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
-public class MeshVertexColorList : IEnumerable<Color>, 
-	IEnumerable
+public class MeshVertexColorList : IList<Color>, 
+	ICollection<Color>, IEnumerable<Color>, IEnumerable, 
+	IList, ICollection, IReadOnlyList<Color>, IReadOnlyCollection<Color>
 ```
 
 **VB**<br />
 ``` VB
 Public Class MeshVertexColorList
-	Implements IEnumerable(Of Color), IEnumerable
+	Implements IList(Of Color), ICollection(Of Color), 
+	IEnumerable(Of Color), IEnumerable, IList, ICollection, 
+	IReadOnlyList(Of Color), IReadOnlyCollection(Of Color)
 ```
 
 The MeshVertexColorList type exposes the following members.
 
 
 ## Properties
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Collections_MeshVertexColorList_Count">Count</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Collections_MeshVertexColorList_Capacity">Capacity</a></td><td>
+Gets or sets the total number of vertex colors the internal data structure can hold without resizing.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Collections_MeshVertexColorList_Count">Count</a></td><td>
 Gets or sets the number of mesh colors.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Collections_MeshVertexColorList_Item">Item</a></td><td>
 Gets or sets the vertex color at the given index. The index must be valid or an IndexOutOfRangeException will be thrown.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Code example](media/CodeExample.png "Code example")</td><td><a href="P_Rhino_Geometry_Collections_MeshVertexColorList_Tag">Tag</a></td><td>
 Gets or sets a mapping information for the mesh associated with these vertex colors.</td></tr></table>&nbsp;
@@ -38,7 +42,9 @@ Adds a new vertex color to the end of the color list.</td></tr><tr><td>![Public 
 Adds a new vertex color to the end of the color list.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexColorList_AppendColors">AppendColors</a></td><td>
 Appends a collection of colors to the vertex color list. For the Mesh to be valid, the number of colors must match the number of vertices.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexColorList_Clear">Clear</a></td><td>
 Clears the vertex color list on the mesh.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexColorList_CreateMonotoneMesh">CreateMonotoneMesh</a></td><td>
-Constructs a valid vertex color list consisting of a single color.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
+Constructs a valid vertex color list consisting of a single color.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_MeshVertexColorList_Destroy">Destroy</a></td><td>
+Releases all memory allocated to store vertex colors. The list capacity will be 0 after this call. 
+Subsequent calls can add new items.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
 Determines whether the specified object is equal to the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td>
 Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.
@@ -67,6 +73,12 @@ Sets all the vertex colors in one go. For the Mesh to be valid, the number of co
 Returns a string that represents the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table>&nbsp;
 <a href="#meshvertexcolorlist-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

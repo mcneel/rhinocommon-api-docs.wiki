@@ -3,7 +3,7 @@
 
 Can add or removed delegates that are raised by a keyboard event.
 
-**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino">Rhino</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -20,6 +20,12 @@ Public Shared Event KeyboardEvent As RhinoApp.KeyboardHookEvent
 
 #### Value
 Type: <a href="T_Rhino_RhinoApp_KeyboardHookEvent">Rhino.RhinoApp.KeyboardHookEvent</a>
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

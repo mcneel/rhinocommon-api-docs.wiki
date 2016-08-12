@@ -3,22 +3,21 @@
 
 Represents the value of a center point and two axes in a plane in three dimensions.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 [SerializableAttribute]
-public struct Plane : IEquatable<Plane>, 
-	IEpsilonComparable<Plane>
+public struct Plane : IEquatable<Plane>
 ```
 
 **VB**<br />
 ``` VB
 <SerializableAttribute>
 Public Structure Plane
-	Implements IEquatable(Of Plane), IEpsilonComparable(Of Plane)
+	Implements IEquatable(Of Plane)
 ```
 
 The Plane type exposes the following members.
@@ -54,8 +53,9 @@ Gets or sets the Z axis vector of this plane.</td></tr></table>&nbsp;
 ## Methods
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Plane_ClosestParameter">ClosestParameter</a></td><td>
 Gets the parameters of the point on the plane closest to a test point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Plane_ClosestPoint">ClosestPoint</a></td><td>
-Gets the point on the plane closest to a test point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Plane_DistanceTo">DistanceTo</a></td><td>
-Returns the signed distance from testPoint to its projection onto this plane. If the point is below the plane, a negative distance is returned.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Plane_EpsilonEquals">EpsilonEquals</a></td><td>
+Gets the point on the plane closest to a test point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Plane_DistanceTo_1">DistanceTo(Point3d)</a></td><td>
+Returns the signed distance from testPoint to its projection onto this plane. If the point is below the plane, a negative distance is returned.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Plane_DistanceTo">DistanceTo(BoundingBox, Double, Double)</a></td><td>
+Returns the signed minimum and maximum distances from bbox to this plane.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Plane_EpsilonEquals">EpsilonEquals</a></td><td>
 Check that all values in other are within epsilon of the values in this</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Plane_Equals_1">Equals(Object)</a></td><td>
 Determines if an object is a plane and has the same components as this plane.
  (Overrides <a href="http://msdn2.microsoft.com/en-us/library/2dts52z7" target="_blank">ValueType.Equals(Object)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Plane_Equals">Equals(Plane)</a></td><td>
@@ -80,7 +80,8 @@ Rotate the plane about a custom anchor point.</td></tr><tr><td>![Public method](
 Constructs the string representation of this plane.
  (Overrides <a href="http://msdn2.microsoft.com/en-us/library/wb77sz3h" target="_blank">ValueType.ToString()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Plane_Transform">Transform</a></td><td>
 Transform the plane with a Transformation matrix.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Plane_Translate">Translate</a></td><td>
-Translate (move) the plane along a vector.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Plane_ValueAt">ValueAt</a></td><td>
+Translate (move) the plane along a vector.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Plane_UpdateEquation">UpdateEquation</a></td><td>
+Update Equations</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Plane_ValueAt">ValueAt</a></td><td>
 Get the value of the plane equation at the point.</td></tr></table>&nbsp;
 <a href="#plane-structure">Back to Top</a>
 
@@ -89,6 +90,12 @@ Get the value of the plane equation at the point.</td></tr></table>&nbsp;
 Determines if two planes are equal.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Plane_op_Inequality">Inequality</a></td><td>
 Determines if two planes are different.</td></tr></table>&nbsp;
 <a href="#plane-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

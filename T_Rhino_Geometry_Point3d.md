@@ -3,7 +3,7 @@
 
 Represents the three coordinates of a point in three-dimensional space, using <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">Double</a>-precision floating point values.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -11,7 +11,7 @@ Represents the three coordinates of a point in three-dimensional space, using <a
 ``` C#
 [SerializableAttribute]
 public struct Point3d : ISerializable, IEquatable<Point3d>, 
-	IComparable<Point3d>, IComparable, IEpsilonComparable<Point3d>
+	IComparable<Point3d>, IComparable
 ```
 
 **VB**<br />
@@ -19,7 +19,7 @@ public struct Point3d : ISerializable, IEquatable<Point3d>,
 <SerializableAttribute>
 Public Structure Point3d
 	Implements ISerializable, IEquatable(Of Point3d), 
-	IComparable(Of Point3d), IComparable, IEpsilonComparable(Of Point3d)
+	IComparable(Of Point3d), IComparable
 ```
 
 The Point3d type exposes the following members.
@@ -61,13 +61,16 @@ Determines whether a set of points is coplanar within a given tolerance.</td></t
 Compares this Point3d with another Point3d. 
 Component evaluation priority is first X, then Y, then Z.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3d_CullDuplicates">CullDuplicates</a></td><td>
 Removes duplicates in the supplied set of points.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Point3d_DistanceTo">DistanceTo</a></td><td>
-Computes the distance between two points.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3d_Divide">Divide</a></td><td>
+Computes the distance between two points.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Point3d_DistanceToSquared">DistanceToSquared</a></td><td>
+Computes the square of the distance between two points. 
+This method is usually largely faster than DistanceTo().</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3d_Divide">Divide</a></td><td>
 Divides a Point3d by a number. 
 (Provided for languages that do not support operator overloading. You can use the / operator otherwise)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Point3d_EpsilonEquals">EpsilonEquals</a></td><td>
 Check that all values in other are within epsilon of the values in this</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Point3d_Equals_1">Equals(Object)</a></td><td>
 Determines whether the specified <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a> is a Point3d and has the same values as the present point.
  (Overrides <a href="http://msdn2.microsoft.com/en-us/library/2dts52z7" target="_blank">ValueType.Equals(Object)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Point3d_Equals">Equals(Point3d)</a></td><td>
-Determines whether the specified Point3d has the same values as the present point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Point3d_GetHashCode">GetHashCode</a></td><td>
+Determines whether the specified Point3d has the same values as the present point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3d_FromPoint3f">FromPoint3f</a></td><td>
+Converts a single-precision point in a double-precision point.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Point3d_GetHashCode">GetHashCode</a></td><td>
 Computes a hash code for the present point.
  (Overrides <a href="http://msdn2.microsoft.com/en-us/library/y3509fc2" target="_blank">ValueType.GetHashCode()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/dfwy45w9" target="_blank">GetType</a></td><td>
 Gets the <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a> of the current instance.
@@ -116,6 +119,12 @@ Subtracts a point from another point.</td></tr><tr><td>![Public operator](media/
 Subtracts a vector from a point.</td></tr><tr><td>![Public operator](media/puboperator.gif "Public operator")![Static member](media/static.gif "Static member")</td><td><a href="M_Rhino_Geometry_Point3d_op_UnaryNegation">UnaryNegation</a></td><td>
 Computes the additive inverse of all coordinates in the point, and returns the new point.</td></tr></table>&nbsp;
 <a href="#point3d-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

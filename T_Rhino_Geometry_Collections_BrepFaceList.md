@@ -6,7 +6,7 @@ Provides access to all the Faces in a Brep object.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Rhino.Geometry.Collections.BrepFaceList<br />
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry_Collections">Rhino.Geometry.Collections</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -54,7 +54,9 @@ Deletes a face at a specified index.</td></tr><tr><td>![Public method](media/pub
 Remove slit trims and slit boundaries from each face.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_BrepFaceList_ShrinkFaces">ShrinkFaces</a></td><td>
 Shrinks all the faces in this Brep. Sometimes the surfaces extend far beyond the trimming boundaries of the Brep Face. This function will remove those portions of the surfaces that are not used.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_BrepFaceList_SplitBipolarFaces">SplitBipolarFaces</a></td><td>
 Splits surfaces with two singularities, like spheres, so the results have at most one singularity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_BrepFaceList_SplitClosedFaces">SplitClosedFaces</a></td><td>
-Splits closed surfaces so they are not closed.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_BrepFaceList_SplitKinkyFace">SplitKinkyFace</a></td><td>
+Splits closed surfaces so they are not closed.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_BrepFaceList_SplitFaceAtTangents">SplitFaceAtTangents</a></td><td>
+Splits the face of a Brep at tangent locations.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_BrepFaceList_SplitFacesAtTangents">SplitFacesAtTangents</a></td><td>
+Splits all of the faces of a Brep at tangent locations.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_BrepFaceList_SplitKinkyFace">SplitKinkyFace</a></td><td>
 Splits a single face into G1 pieces.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_BrepFaceList_SplitKinkyFaces">SplitKinkyFaces()</a></td><td>
 Splits any faces with creases into G1 pieces.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_BrepFaceList_SplitKinkyFaces_1">SplitKinkyFaces(Double)</a></td><td>
 Splits any faces with creases into G1 pieces.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Collections_BrepFaceList_SplitKinkyFaces_2">SplitKinkyFaces(Double, Boolean)</a></td><td>
@@ -64,6 +66,12 @@ Standardize all faces in the brep.</td></tr><tr><td>![Public method](media/pubme
 Returns a string that represents the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table>&nbsp;
 <a href="#brepfacelist-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

@@ -8,7 +8,7 @@ This is fundamentally a class that derives from <a href="T_Rhino_Geometry_Curve"
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Rhino_Runtime_CommonObject">Rhino.Runtime.CommonObject</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Rhino_Geometry_GeometryBase">Rhino.Geometry.GeometryBase</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Rhino_Geometry_Curve">Rhino.Geometry.Curve</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rhino.Geometry.PolylineCurve<br />
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -86,11 +86,13 @@ Gets the amount of user strings.
 If this curve is closed, then modify it so that the start/end point is at curve parameter t.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ChangeDimension">ChangeDimension</a></td><td>
 Changes the dimension of a curve.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ClosedCurveOrientation">ClosedCurveOrientation(Plane)</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ClosedCurveOrientation">ClosedCurveOrientation()</a></td><td>
+Determines the orientation (counterclockwise or clockwise) of a closed, planar curve in the world xy plane. Only works with simple (no self intersections) closed, planar curves.
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ClosedCurveOrientation_1">ClosedCurveOrientation(Plane)</a></td><td>
 Determines the orientation (counterclockwise or clockwise) of a closed, planar curve in a given plane. Only works with simple (no self intersections) closed, planar curves.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ClosedCurveOrientation_1">ClosedCurveOrientation(Transform)</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ClosedCurveOrientation_2">ClosedCurveOrientation(Transform)</a></td><td>
 Determines the orientation (counterclockwise or clockwise) of a closed, planar curve. Only works with simple (no self intersections) closed, planar curves.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ClosedCurveOrientation_2">ClosedCurveOrientation(Vector3d)</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ClosedCurveOrientation_3">ClosedCurveOrientation(Vector3d)</a></td><td>
 Determines the orientation (counterclockwise or clockwise) of a closed, planar curve in a given plane. Only works with simple (no self intersections) closed, planar curves.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ClosestPoint">ClosestPoint(Point3d, Double)</a></td><td>
 Finds parameter of the point on a curve that is closest to testPoint. If the maximumDistance parameter is > 0, then only points whose distance to the given point is <= maximumDistance will be returned. Using a positive value of maximumDistance can substantially speed up the search.
@@ -174,9 +176,13 @@ Extends a curve by a line until it intersects a collection of objects.
 Extends a curve on a surface.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ExtendOnSurface_1">ExtendOnSurface(CurveEnd, Surface)</a></td><td>
 Extends a curve on a surface.
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ExtremeParameters">ExtremeParameters</a></td><td>
+Returns the parameter values of all local extrema. Parameter values are in increasing order so consecutive extrema define an interval on which each component of the curve is monotone. Note, non-periodic curves always return the end points.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_Fair">Fair</a></td><td>
 Fairs a curve object. Fair works best on degree 3 (cubic) curves. Attempts to remove large curvature variations while limiting the geometry changes to be no more than the specified tolerance.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_Rhino_Runtime_CommonObject_Finalize">Finalize</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize()</a></td><td>
+Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_Rhino_Runtime_CommonObject_Finalize">Finalize()</a></td><td>
 Passively reclaims unmanaged resources when the class user did not explicitly call Dispose().
  (Inherited from <a href="T_Rhino_Runtime_CommonObject">CommonObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_Fit">Fit</a></td><td>
 Fits a new curve through an existing curve.
@@ -190,7 +196,11 @@ Aligned Boundingbox solver. Gets the plane aligned boundingbox.
 Aligned Boundingbox solver. Gets the world axis aligned boundingbox for the transformed geometry.
  (Inherited from <a href="T_Rhino_Geometry_GeometryBase">GeometryBase</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_GeometryBase_GetBoundingBox_1">GetBoundingBox(Plane, Box)</a></td><td>
 Aligned Boundingbox solver. Gets the plane aligned boundingbox.
- (Inherited from <a href="T_Rhino_Geometry_GeometryBase">GeometryBase</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_GetCurveParameterFromNurbsFormParameter">GetCurveParameterFromNurbsFormParameter</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_GeometryBase">GeometryBase</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_GetConicSectionType">GetConicSectionType()</a></td><td>
+Returns the type of conic section based on the curve's shape.
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_GetConicSectionType_1">GetConicSectionType(Point3d, Point3d, Point3d)</a></td><td>
+Returns the type of conic section based on the curve's shape.
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_GetCurveParameterFromNurbsFormParameter">GetCurveParameterFromNurbsFormParameter</a></td><td>
 Convert a NURBS curve parameter to a curve parameter.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/zdee4b3y" target="_blank">GetHashCode</a></td><td>
 Serves as the default hash function.
@@ -320,7 +330,8 @@ This overload allows to specify different offsets for different curve parameters
 
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_Rhino_Geometry_GeometryBase_OnSwitchToNonConst">OnSwitchToNonConst</a></td><td>
 Is called when a non-const operation occurs.
- (Inherited from <a href="T_Rhino_Geometry_GeometryBase">GeometryBase</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_PerpendicularFrameAt">PerpendicularFrameAt</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_GeometryBase">GeometryBase</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_PolylineCurve_Parameter">Parameter</a></td><td>
+Gets a parameter at a specified index in the polyline curve.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_PerpendicularFrameAt">PerpendicularFrameAt</a></td><td>
 Return a 3d frame at a parameter. This is slightly different than FrameAt in that the frame is computed in a way so there is minimal rotation from one frame to the next.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_PolylineCurve_Point">Point</a></td><td>
 Gets a point at a specified index in the polyline curve.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Code example](media/CodeExample.png "Code example")</td><td><a href="M_Rhino_Geometry_Curve_PointAt">PointAt</a></td><td>
@@ -345,7 +356,8 @@ Rotates the object about the specified axis. A positive rotation angle results i
 Scales the object by the specified factor. The scale is centered at the origin.
  (Inherited from <a href="T_Rhino_Geometry_GeometryBase">GeometryBase</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_SetEndPoint">SetEndPoint</a></td><td>
 Forces the curve to end at a specified point. Not all curve types support this operation.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_PolylineCurve_SetPoint">SetPoint</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_PolylineCurve_SetParameter">SetParameter</a></td><td>
+Sets a parameter at a specified index in the polyline curve.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_PolylineCurve_SetPoint">SetPoint</a></td><td>
 Sets a point at a specified index in the polyline curve.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_SetStartPoint">SetStartPoint</a></td><td>
 Forces the curve to start at a specified point. Not all curve types support this operation.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_GeometryBase_SetUserString">SetUserString</a></td><td>
@@ -370,13 +382,17 @@ The PolyCurve has the following properties
 Same as SimplifyCurve, but simplifies only the last two segments at "side" end.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_SpanDomain">SpanDomain</a></td><td>
 Get the domain of the curve span with the given index. Use the SpanCount property to test how many spans there are.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_Split_2">Split(IEnumerable(Double))</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_Split_4">Split(IEnumerable(Double))</a></td><td>
 Splits (divides) the curve at a series of specified parameters. The parameter must be in the interior of the curve's domain.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_Split_3">Split(Double)</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_Split_5">Split(Double)</a></td><td>
 Splits (divides) the curve at the specified parameter. The parameter must be in the interior of the curve's domain.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_Split">Split(Brep, Double)</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_Split">Split(Brep, Double)</a></td><td> **Obsolete. **
 Splits a curve into pieces using a polysurface.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_Split_1">Split(Surface, Double)</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_Split_2">Split(Surface, Double)</a></td><td> **Obsolete. **
+Splits a curve into pieces using a surface.
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_Split_1">Split(Brep, Double, Double)</a></td><td>
+Splits a curve into pieces using a polysurface.
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_Split_3">Split(Surface, Double, Double)</a></td><td>
 Splits a curve into pieces using a surface.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_TangentAt">TangentAt</a></td><td>
 Evaluates the unit tangent vector at a curve parameter.
@@ -384,7 +400,8 @@ Evaluates the unit tangent vector at a curve parameter.
 Constructs a NURBS curve representation of this curve.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ToNurbsCurve_1">ToNurbsCurve(Interval)</a></td><td>
 Constructs a NURBS curve representation of this curve.
- (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ToPolyline">ToPolyline(Int32, Int32, Double, Double, Double, Double, Double, Double, Boolean)</a></td><td>
+ (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_PolylineCurve_ToPolyline">ToPolyline()</a></td><td>
+Returns the underlying Polyline, or points.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ToPolyline">ToPolyline(Int32, Int32, Double, Double, Double, Double, Double, Double, Boolean)</a></td><td>
 Gets a polyline approximation of a curve.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Rhino_Geometry_Curve_ToPolyline_1">ToPolyline(Int32, Int32, Double, Double, Double, Double, Double, Double, Boolean, Interval)</a></td><td>
 Gets a polyline approximation of a curve.
@@ -432,6 +449,12 @@ Several types of Curve can have the form of a polyline including a degree 1 Nurb
 Several types of Curve can have the form of a polyline including a degree 1 NurbsCurve, a PolylineCurve, and a PolyCurve all of whose segments are some form of polyline. IsPolyline tests a curve to see if it can be represented as a polyline.
  (Inherited from <a href="T_Rhino_Geometry_Curve">Curve</a>.)</td></tr></table>&nbsp;
 <a href="#polylinecurve-class">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

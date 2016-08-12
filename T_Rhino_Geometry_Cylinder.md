@@ -3,21 +3,20 @@
 
 Represents the values of a plane, a radius and two heights -on top and beneath- that define a right circular cylinder.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 [SerializableAttribute]
-public struct Cylinder : IEpsilonComparable<Cylinder>
+public struct Cylinder
 ```
 
 **VB**<br />
 ``` VB
 <SerializableAttribute>
 Public Structure Cylinder
-	Implements IEpsilonComparable(Of Cylinder)
 ```
 
 The Cylinder type exposes the following members.
@@ -37,7 +36,8 @@ Gets or sets the start height of the cylinder.</td></tr><tr><td>![Public propert
 Gets or sets the end height of the cylinder. If the end height equals the start height, the cylinder is presumed to be infinite.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Cylinder_IsFinite">IsFinite</a></td><td>
 true if the cylinder is finite (Height0 != Height1) false if the cylinder is infinite.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Cylinder_IsValid">IsValid</a></td><td>
 Gets a boolean value indicating whether this cylinder is valid. 
-A valid cylinder is represented by a valid circle and two valid heights.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Cylinder_TotalHeight">TotalHeight</a></td><td>
+A valid cylinder is represented by a valid circle and two valid heights.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Cylinder_Radius">Radius</a></td><td>
+Gets or sets the radius of the cylinder.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Rhino_Geometry_Cylinder_TotalHeight">TotalHeight</a></td><td>
 Gets the height of the cylinder. Infinite cylinders have a height of zero, not Double.PositiveInfinity.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_Rhino_Geometry_Cylinder_Unset">Unset</a></td><td>
 Gets an invalid Cylinder.</td></tr></table>&nbsp;
 <a href="#cylinder-structure">Back to Top</a>
@@ -59,6 +59,12 @@ Constructs a RevSurface representation of this Cylinder. This is synonymous with
 Returns the fully qualified type name of this instance.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/aey3s293" target="_blank">ValueType</a>.)</td></tr></table>&nbsp;
 <a href="#cylinder-structure">Back to Top</a>
+
+## Version Information
+
+
+####  
+Supported in: 6.0.16224.21491, 5D58w<br />
 
 ## See Also
 

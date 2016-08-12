@@ -3,7 +3,7 @@
 
 Actively reclaims unmanaged resources that this instance uses.
 
-**Namespace:**&nbsp;<a href="N_Rhino_Render">Rhino.Render</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: 5.1.50000.0 (5.0.20693.0)
+**Namespace:**&nbsp;<a href="N_Rhino_Render">Rhino.Render</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
 ## Syntax
 
@@ -20,6 +20,12 @@ Public Sub Dispose
 
 #### Implements
 <a href="http://msdn2.microsoft.com/en-us/library/es4s3w1d" target="_blank">IDisposable.Dispose()</a><br />
+
+## Version Information
+
+
+####  
+Supported in: 5D58w<br />
 
 ## See Also
 

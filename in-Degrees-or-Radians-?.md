@@ -1,7 +1,7 @@
 # Arc.AngleDegrees Property 
  
 
-Gets or sets the sweep -or subtended- angle (in Radians) for this arc segment.
+Gets or sets the sweep -or subtended- angle (in Degrees) for this arc segment.
 
 **Namespace:**&nbsp;<a href="N_Rhino_Geometry">Rhino.Geometry</a><br />**Assembly:**&nbsp;RhinoCommon (in RhinoCommon.dll) Version: Rhino 6.0
 
